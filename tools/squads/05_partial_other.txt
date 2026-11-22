@@ -1,0 +1,9 @@
+# partial: ~ = unknown slot (keeps placeholder), name without number = number auto-assigned
+365|~;~,~,~,~;Ndidi 6,G. Fernandes,~;Trossard,T. Abraham,~;~,~,~,~,~
+379|Onana 24;~,Denswil 5,~,~;B. Mendy,~,~;Salah 11,Onuachu 9,Trezeguet 7;~,~,~,~,~
+188|ter Stegen 1;~,Blind 17,~,~;Brandt 10,Taylor 8,~;Godts 11,Weghorst 25,~;~,~,~,~,~
+187|~;Goes 4,~,~,~;K. Smit 8,~,~;Parrott 9,M. de Wit 10,~;~,~,~,~,~
+297|Pandur 1;Tavernier 2,~,~,~;Raskin 43,Diomande 14,~;Gassama 17,~,~;Nedeljkovic,~,~,~,~
+293|Gordon 1;~,~,~,~;Devlin 8,~,~;Shankland 39,~,~;~,~,~,~,~
+148|~;Elustondo 5,~,Baba 21,Kedziora 3;Santamaria 6,Konstantelias 10,~;Zivkovic 14,~,~;~,~,~,~,~
+149|Pena 1;~,~,~,~;Bakasetas 10,~,~;~,~,~;~,~,~,~,~

@@ -1,0 +1,3398 @@
+{
+ "_readme": "Data jersey NYATA musim 2026/27 (v9). sponsor = [baris1, baris2?] sponsor dada utama; maker = merek apparel asli; home = [warna utama, warna kedua, motif] identitas kit kandang. Klub tanpa entri tidak menampilkan sponsor/merek (tidak ada nama fiktif). Sumber: Wikipedia musim 2026-27 (La Liga, Bundesliga, Serie A, Ligue 1), SportsKhabri (Premier League), FootyHeadlines/Football Kit Archive (maker liga lain). Kosongkan sponsor ([]) bila klub memang polos.",
+ "clubs": {
+  "real-82": {
+   "sponsor": [
+    "Vitality"
+   ],
+   "maker": "Hummel"
+  },
+  "real-83": {
+   "sponsor": [
+    "Emirates"
+   ],
+   "maker": "Adidas"
+  },
+  "real-84": {
+   "sponsor": [
+    "Visit Rwanda"
+   ],
+   "maker": "Adidas"
+  },
+  "real-85": {
+   "sponsor": [
+    "Indeed"
+   ],
+   "maker": "Joma"
+  },
+  "real-86": {
+   "sponsor": [
+    "American Express"
+   ],
+   "maker": "Nike"
+  },
+  "real-87": {
+   "sponsor": [
+    "Circle"
+   ],
+   "maker": "Nike"
+  },
+  "real-88": {
+   "sponsor": [
+    "Monzo"
+   ],
+   "maker": "Hummel"
+  },
+  "real-89": {
+   "sponsor": [
+    "Temporal"
+   ],
+   "maker": "Macron"
+  },
+  "real-90": {
+   "sponsor": [
+    "CMC Markets"
+   ],
+   "maker": "Castore"
+  },
+  "real-91": {
+   "sponsor": [
+    "ClickHouse"
+   ],
+   "maker": "Adidas"
+  },
+  "real-92": {
+   "sponsor": [
+    "Corendon"
+   ],
+   "maker": "OXEN"
+  },
+  "real-93": {
+   "sponsor": [
+    "Halo"
+   ],
+   "maker": "Umbro"
+  },
+  "real-94": {
+   "sponsor": [
+    "Red Bull"
+   ],
+   "maker": "Adidas"
+  },
+  "real-95": {
+   "sponsor": [
+    "Standard Chartered"
+   ],
+   "maker": "Adidas"
+  },
+  "real-96": {
+   "sponsor": [
+    "Etihad Airways"
+   ],
+   "maker": "Puma"
+  },
+  "real-97": {
+   "sponsor": [
+    "Snapdragon"
+   ],
+   "maker": "Adidas"
+  },
+  "real-98": {
+   "sponsor": [
+    "KNOX",
+    "Hydrate"
+   ],
+   "maker": "Adidas"
+  },
+  "real-99": {
+   "sponsor": [
+    "Marex"
+   ],
+   "maker": "Adidas"
+  },
+  "real-100": {
+   "sponsor": [],
+   "maker": "Hummel"
+  },
+  "real-101": {
+   "sponsor": [
+    "AIA"
+   ],
+   "maker": "Nike"
+  },
+  "real-314": {
+   "sponsor": [
+    "Kutxabank"
+   ],
+   "maker": "Castore"
+  },
+  "real-315": {
+   "sponsor": [
+    "Riyadh Air"
+   ],
+   "maker": "Nike"
+  },
+  "real-316": {
+   "sponsor": [
+    "Kosner"
+   ],
+   "maker": "Macron"
+  },
+  "real-317": {
+   "sponsor": [
+    "Estrella Galicia",
+    "0,0"
+   ],
+   "maker": "Hummel"
+  },
+  "real-318": {
+   "sponsor": [
+    "Estrella Galicia",
+    "0,0"
+   ],
+   "maker": "Nike"
+  },
+  "real-319": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-320": {
+   "sponsor": [],
+   "maker": "Nike"
+  },
+  "real-321": {
+   "sponsor": [
+    "Spotify"
+   ],
+   "maker": "Nike"
+  },
+  "real-322": {
+   "sponsor": [
+    "Tecnocasa"
+   ],
+   "maker": "Joma"
+  },
+  "real-323": {
+   "sponsor": [
+    "Sesame HR"
+   ],
+   "maker": "Macron"
+  },
+  "real-324": {
+   "sponsor": [
+    "Sabor a Málaga"
+   ],
+   "maker": "Hummel"
+  },
+  "real-325": {
+   "sponsor": [
+    "Arctempus"
+   ],
+   "maker": "Kelme"
+  },
+  "real-326": {
+   "sponsor": [
+    "Eni Plenitude"
+   ],
+   "maker": "Austral"
+  },
+  "real-327": {
+   "sponsor": [
+    "Digi"
+   ],
+   "maker": "Umbro"
+  },
+  "real-328": {
+   "sponsor": [
+    "Gree"
+   ],
+   "maker": "Hummel"
+  },
+  "real-329": {
+   "sponsor": [
+    "Emirates"
+   ],
+   "maker": "Adidas"
+  },
+  "real-330": {
+   "sponsor": [
+    "Baghdadi Capital"
+   ],
+   "maker": "Joma"
+  },
+  "real-331": {
+   "sponsor": [
+    "Fundación 1890"
+   ],
+   "maker": "Adidas"
+  },
+  "real-332": {
+   "sponsor": [
+    "TM Real Estate"
+   ],
+   "maker": "Puma"
+  },
+  "real-333": {
+   "sponsor": [
+    "Pamesa",
+    "Cerámica"
+   ],
+   "maker": "Joma"
+  },
+  "real-120": {
+   "sponsor": [
+    "REWE"
+   ],
+   "maker": "Adidas"
+  },
+  "real-121": {
+   "sponsor": [
+    "Raisin Bank"
+   ],
+   "maker": "Adidas"
+  },
+  "real-122": {
+   "sponsor": [
+    "Kömmerling"
+   ],
+   "maker": "Jako"
+  },
+  "real-123": {
+   "sponsor": [
+    "Barmenia",
+    "Gothaer"
+   ],
+   "maker": "New Balance"
+  },
+  "real-124": {
+   "sponsor": [
+    "Telekom"
+   ],
+   "maker": "Adidas"
+  },
+  "real-125": {
+   "sponsor": [
+    "Vodafone"
+   ],
+   "maker": "Puma"
+  },
+  "real-126": {
+   "sponsor": [
+    "Reuter"
+   ],
+   "maker": "Puma"
+  },
+  "real-127": {
+   "sponsor": [
+    "Indeed"
+   ],
+   "maker": "Adidas"
+  },
+  "real-128": {
+   "sponsor": [
+    "WWK",
+    "Versicherung"
+   ],
+   "maker": "Mizuno"
+  },
+  "real-129": {
+   "sponsor": [
+    "Beumer Group"
+   ],
+   "maker": "Adidas"
+  },
+  "real-130": {
+   "sponsor": [
+    "HanseMerkur"
+   ],
+   "maker": "Adidas"
+  },
+  "real-131": {
+   "sponsor": [
+    "Red Bull"
+   ],
+   "maker": "Puma"
+  },
+  "real-132": {
+   "sponsor": [
+    "Lexware"
+   ],
+   "maker": "Nike"
+  },
+  "real-133": {
+   "sponsor": [
+    "Hedenkamp"
+   ],
+   "maker": "Hummel"
+  },
+  "real-134": {
+   "sponsor": [
+    "HYLO"
+   ],
+   "maker": "Nike"
+  },
+  "real-135": {
+   "sponsor": [
+    "Matthäi"
+   ],
+   "maker": "Hummel"
+  },
+  "real-136": {
+   "sponsor": [
+    "SAP"
+   ],
+   "maker": "Macron"
+  },
+  "real-137": {
+   "sponsor": [
+    "LBBW"
+   ],
+   "maker": "Jako"
+  },
+  "real-166": {
+   "sponsor": [
+    "Emirates"
+   ],
+   "maker": "Puma"
+  },
+  "real-167": {
+   "sponsor": [
+    "DAZN Bet"
+   ],
+   "maker": "Nike"
+  },
+  "real-168": {
+   "sponsor": [
+    "Mediacom"
+   ],
+   "maker": "Joma"
+  },
+  "real-169": {
+   "sponsor": [
+    "Eurobet"
+   ],
+   "maker": "Adidas"
+  },
+  "real-170": {
+   "sponsor": [
+    "Lete"
+   ],
+   "maker": "New Balance"
+  },
+  "real-171": {
+   "sponsor": [
+    "Saputo"
+   ],
+   "maker": "Macron"
+  },
+  "real-172": {
+   "sponsor": [
+    "Sardegna",
+    "Turismo"
+   ],
+   "maker": "EYE Sport"
+  },
+  "real-173": {
+   "sponsor": [
+    "Revolut"
+   ],
+   "maker": "Adidas"
+  },
+  "real-174": {
+   "sponsor": [
+    "Banca Popolare",
+    "del Frusinate"
+   ],
+   "maker": "Zeus"
+  },
+  "real-175": {
+   "sponsor": [
+    "Pulsee",
+    "Luce e Gas"
+   ],
+   "maker": "Kappa"
+  },
+  "real-176": {
+   "sponsor": [
+    "Betsson"
+   ],
+   "maker": "Nike"
+  },
+  "real-177": {
+   "sponsor": [
+    "Jeep"
+   ],
+   "maker": "Adidas"
+  },
+  "real-178": {
+   "sponsor": [
+    "Prometeon"
+   ],
+   "maker": "Puma"
+  },
+  "real-179": {
+   "sponsor": [],
+   "maker": "Mizuno"
+  },
+  "real-180": {
+   "sponsor": [
+    "MSC Cruises"
+   ],
+   "maker": "EA7"
+  },
+  "real-181": {
+   "sponsor": [
+    "Suzuki"
+   ],
+   "maker": "Joma"
+  },
+  "real-182": {
+   "sponsor": [
+    "DEGHI"
+   ],
+   "maker": "Adidas"
+  },
+  "real-183": {
+   "sponsor": [
+    "Mapei"
+   ],
+   "maker": "Puma"
+  },
+  "real-184": {
+   "sponsor": [
+    "Friuli Venezia",
+    "Giulia"
+   ],
+   "maker": "Macron"
+  },
+  "real-185": {
+   "sponsor": [
+    "Cynar",
+    "Spritz"
+   ],
+   "maker": "Nocta"
+  },
+  "real-102": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-103": {
+   "sponsor": [
+    "APM Monaco"
+   ],
+   "maker": "Mizuno"
+  },
+  "real-104": {
+   "sponsor": [],
+   "maker": "Nike"
+  },
+  "real-105": {
+   "sponsor": [
+    "Etihad Airways"
+   ],
+   "maker": "Puma"
+  },
+  "real-106": {
+   "sponsor": [
+    "Jean Floc'h"
+   ],
+   "maker": "Joma"
+  },
+  "real-107": {
+   "sponsor": [
+    "Casadora"
+   ],
+   "maker": "Nike"
+  },
+  "real-108": {
+   "sponsor": [
+    "Boulanger"
+   ],
+   "maker": "New Balance"
+  },
+  "real-109": {
+   "sponsor": [
+    "Seafrigo"
+   ],
+   "maker": "Hummel"
+  },
+  "real-110": {
+   "sponsor": [
+    "Hexaom"
+   ],
+   "maker": "Adidas"
+  },
+  "real-111": {
+   "sponsor": [
+    "Robinhood"
+   ],
+   "maker": "Kappa"
+  },
+  "real-112": {
+   "sponsor": [
+    "Emirates"
+   ],
+   "maker": "Adidas"
+  },
+  "real-113": {
+   "sponsor": [
+    "CMA CGM"
+   ],
+   "maker": "Puma"
+  },
+  "real-114": {
+   "sponsor": [
+    "Bahrain Victorious"
+   ],
+   "maker": "Adidas"
+  },
+  "real-115": {
+   "sponsor": [
+    "Qatar Airways"
+   ],
+   "maker": "Nike"
+  },
+  "real-116": {
+   "sponsor": [
+    "Auchan"
+   ],
+   "maker": "Adidas"
+  },
+  "real-117": {
+   "sponsor": [
+    "Winamax"
+   ],
+   "maker": "Adidas"
+  },
+  "real-118": {
+   "sponsor": [
+    "Quéguiner",
+    "Matériaux"
+   ],
+   "maker": "Adidas"
+  },
+  "real-119": {
+   "sponsor": [
+    "Samsic"
+   ],
+   "maker": "Puma"
+  },
+  "real-253": {
+   "sponsor": [
+    "Emirates"
+   ],
+   "maker": "Adidas"
+  },
+  "real-247": {
+   "sponsor": [
+    "Betano"
+   ],
+   "maker": "New Balance"
+  },
+  "real-254": {
+   "sponsor": [
+    "Betano"
+   ],
+   "maker": "Nike"
+  },
+  "real-289": {
+   "sponsor": [
+    "Dafabet"
+   ],
+   "maker": "Adidas"
+  },
+  "real-297": {
+   "sponsor": [
+    "Unibet"
+   ],
+   "maker": "Umbro"
+  },
+  "real-295": {
+   "sponsor": [
+    "James Frew"
+   ],
+   "maker": "Hummel"
+  },
+  "real-22": {
+   "sponsor": [
+    "Sunweb"
+   ],
+   "maker": "Adidas"
+  },
+  "real-55": {
+   "sponsor": [],
+   "maker": "Adidas"
+  },
+  "real-366": {
+   "sponsor": [
+    "Çaykur"
+   ],
+   "maker": "Adidas"
+  },
+  "real-197": {
+   "sponsor": [
+    "Zonneplan"
+   ],
+   "maker": "Adidas"
+  },
+  "real-365": {
+   "sponsor": [
+    "Beko"
+   ],
+   "maker": "Nike"
+  },
+  "real-370": {
+   "sponsor": [
+    "Otokoç"
+   ],
+   "maker": "Adidas"
+  },
+  "real-139": {
+   "sponsor": [
+    "Pame Stoixima"
+   ],
+   "maker": "Nike"
+  },
+  "real-154": {
+   "sponsor": [
+    "Panorama North"
+   ],
+   "maker": "Reebok"
+  },
+  "real-188": {
+   "sponsor": [
+    "Ziggo"
+   ],
+   "maker": "Adidas"
+  },
+  "real-4": {
+   "sponsor": [
+    "Red Bull"
+   ],
+   "maker": "Puma"
+  },
+  "real-313": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-371": {
+   "sponsor": [
+    "Pasifik Holding"
+   ],
+   "maker": "Puma"
+  },
+  "real-186": {
+   "sponsor": [],
+   "maker": "Erreà"
+  },
+  "real-187": {
+   "sponsor": [
+    "AFAS Software"
+   ],
+   "maker": "Nike"
+  },
+  "real-189": {
+   "sponsor": [
+    "DSW"
+   ],
+   "maker": "Robey"
+  },
+  "real-190": {
+   "sponsor": [
+    "OG Clean Fuels"
+   ],
+   "maker": "Robey"
+  },
+  "real-191": {
+   "sponsor": [
+    "ThermoSolutions"
+   ],
+   "maker": "Castore"
+  },
+  "real-192": {
+   "sponsor": [
+    "Indeed"
+   ],
+   "maker": "Castore"
+  },
+  "real-193": {
+   "sponsor": [
+    "MediaMarkt"
+   ],
+   "maker": "Castore"
+  },
+  "real-194": {
+   "sponsor": [
+    "Hurkmans"
+   ],
+   "maker": "Robey"
+  },
+  "real-195": {
+   "sponsor": [
+    "Retro Bridge",
+    "One Click Steel"
+   ],
+   "maker": "Stanno"
+  },
+  "real-196": {
+   "sponsor": [
+    "Nexperia"
+   ],
+   "maker": "Robey"
+  },
+  "real-198": {
+   "sponsor": [
+    "Brainport",
+    "Eindhoven"
+   ],
+   "maker": "Puma"
+  },
+  "real-199": {
+   "sponsor": [
+    "Dijkstra Draisma"
+   ],
+   "maker": "Adidas"
+  },
+  "real-200": {
+   "sponsor": [
+    "Wolkom",
+    "Onbegrensd Fryslân"
+   ],
+   "maker": "Macron"
+  },
+  "real-201": {
+   "sponsor": [
+    "BUKO"
+   ],
+   "maker": "Robey"
+  },
+  "real-202": {
+   "sponsor": [
+    "De Goudse"
+   ],
+   "maker": "Robey"
+  },
+  "real-203": {
+   "sponsor": [],
+   "maker": "Robey"
+  },
+  "real-238": {
+   "sponsor": [
+    "Visabeira"
+   ],
+   "maker": "Joma"
+  },
+  "real-244": {
+   "sponsor": [
+    "Placard"
+   ],
+   "maker": "Nike"
+  },
+  "real-245": {
+   "sponsor": [
+    "bwin"
+   ],
+   "maker": "Skita"
+  },
+  "real-252": {
+   "sponsor": [
+    "Solverde"
+   ],
+   "maker": "Puma"
+  },
+  "real-243": {
+   "sponsor": [
+    "bwin"
+   ],
+   "maker": "Adidas"
+  },
+  "real-248": {
+   "sponsor": [
+    "Solverde"
+   ],
+   "maker": "Reebok"
+  },
+  "real-241": {
+   "sponsor": [
+    "Lebull"
+   ],
+   "maker": "Adidas"
+  },
+  "real-246": {
+   "sponsor": [
+    "bwin"
+   ],
+   "maker": "Puma"
+  },
+  "real-249": {
+   "sponsor": [
+    "Goldenpark",
+    "Casino"
+   ],
+   "maker": "Joma"
+  },
+  "real-242": {
+   "sponsor": [
+    "bwin"
+   ],
+   "maker": "Hummel"
+  },
+  "real-250": {
+   "sponsor": [
+    "Placard"
+   ],
+   "maker": "CDT"
+  },
+  "real-239": {
+   "sponsor": [
+    "Coral",
+    "Cerveja"
+   ],
+   "maker": "Kappa"
+  },
+  "real-251": {
+   "sponsor": [
+    "Lebull"
+   ],
+   "maker": "Adidas"
+  },
+  "real-240": {
+   "sponsor": [
+    "Lebull"
+   ],
+   "maker": "Puma"
+  },
+  "real-255": {
+   "sponsor": [
+    "Placard"
+   ],
+   "maker": "Hummel"
+  },
+  "real-362": {
+   "sponsor": [],
+   "maker": "Puma"
+  },
+  "real-363": {
+   "sponsor": [
+    "Otostore"
+   ],
+   "maker": "Nike"
+  },
+  "real-367": {
+   "sponsor": [
+    "ARCA Aero"
+   ],
+   "maker": "Joma"
+  },
+  "real-368": {
+   "sponsor": [
+    "Aşkale Çimento"
+   ],
+   "maker": "Umbro"
+  },
+  "real-369": {
+   "sponsor": [],
+   "maker": "Nike"
+  },
+  "real-373": {
+   "sponsor": [
+    "Cajun Corner"
+   ],
+   "maker": "Nike"
+  },
+  "real-374": {
+   "sponsor": [
+    "Euroil"
+   ],
+   "maker": "Umbro"
+  },
+  "real-375": {
+   "sponsor": [
+    "Aksa"
+   ],
+   "maker": "Adidas"
+  },
+  "real-376": {
+   "sponsor": [
+    "Safiport"
+   ],
+   "maker": "Adidas"
+  },
+  "real-377": {
+   "sponsor": [
+    "Tümosan"
+   ],
+   "maker": "Hummel"
+  },
+  "real-378": {
+   "sponsor": [
+    "CoreX Holding"
+   ],
+   "maker": "Hummel"
+  },
+  "real-379": {
+   "sponsor": [
+    "Papara"
+   ],
+   "maker": "Joma"
+  },
+  "real-28": {
+   "sponsor": [
+    "Lotto"
+   ],
+   "maker": "O'Neills"
+  },
+  "real-225": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Macron"
+  },
+  "real-12": {
+   "sponsor": [
+    "Golden Palace News",
+    "Volvo Automobilia"
+   ],
+   "maker": "Puma"
+  },
+  "real-13": {
+   "sponsor": [
+    "Betsson.sport"
+   ],
+   "maker": "Castore"
+  },
+  "real-14": {
+   "sponsor": [
+    "Baloise"
+   ],
+   "maker": "Craft"
+  },
+  "real-15": {
+   "sponsor": [
+    "Beobank",
+    "Wilms"
+   ],
+   "maker": "Nike"
+  },
+  "real-16": {
+   "sponsor": [],
+   "maker": "Erreà"
+  },
+  "real-17": {
+   "sponsor": [
+    "Telenet"
+   ],
+   "maker": "Erreà"
+  },
+  "real-20": {
+   "sponsor": [
+    "STAR SPORT TV"
+   ],
+   "maker": "Jako"
+  },
+  "real-23": {
+   "sponsor": [
+    "Circus Daily"
+   ],
+   "maker": "Stanno"
+  },
+  "real-27": {
+   "sponsor": [
+    "Circus Daily"
+   ],
+   "maker": "Macron"
+  },
+  "real-288": {
+   "sponsor": [
+    "Texo Group"
+   ],
+   "maker": "Macron"
+  },
+  "real-290": {
+   "sponsor": [
+    "Crown Engineering"
+   ],
+   "maker": "Macron"
+  },
+  "real-291": {
+   "sponsor": [
+    "Quinn Casino"
+   ],
+   "maker": "Erreà"
+  },
+  "real-292": {
+   "sponsor": [
+    "McEwan Fraser Legal"
+   ],
+   "maker": "O'Neills"
+  },
+  "real-293": {
+   "sponsor": [
+    "Stellar Omada"
+   ],
+   "maker": "Hummel"
+  },
+  "real-296": {
+   "sponsor": [
+    "Lime"
+   ],
+   "maker": "Macron"
+  },
+  "real-298": {
+   "sponsor": [
+    "MandM"
+   ],
+   "maker": "Puma"
+  },
+  "real-299": {
+   "sponsor": [
+    "Consilium"
+   ],
+   "maker": "Macron"
+  },
+  "real-0": {
+   "sponsor": [
+    "Frankstahl"
+   ],
+   "maker": "Macron"
+  },
+  "real-1": {
+   "sponsor": [
+    "Mapei"
+   ],
+   "maker": "Macron"
+  },
+  "real-2": {
+   "sponsor": [
+    "Backaldrin",
+    "Kornspitz"
+   ],
+   "maker": "Adidas"
+  },
+  "real-3": {
+   "sponsor": [
+    "Wien Energie"
+   ],
+   "maker": "Mizuno"
+  },
+  "real-5": {
+   "sponsor": [],
+   "maker": "Erreà"
+  },
+  "real-7": {
+   "sponsor": [
+    "Puntigamer"
+   ],
+   "maker": "Nike"
+  },
+  "real-350": {
+   "sponsor": [
+    "yuh"
+   ],
+   "maker": "Nike"
+  },
+  "real-353": {
+   "sponsor": [
+    "Chatur Hotels"
+   ],
+   "maker": "Erreà"
+  },
+  "real-361": {
+   "sponsor": [],
+   "maker": "Adidas"
+  },
+  "real-147": {
+   "sponsor": [
+    "Stoiximan"
+   ],
+   "maker": "Adidas"
+  },
+  "real-148": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Macron"
+  },
+  "real-149": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Adidas"
+  },
+  "real-144": {
+   "sponsor": [
+    "Novibet"
+   ],
+   "maker": "Macron"
+  },
+  "real-146": {
+   "sponsor": [
+    "Betsson"
+   ],
+   "maker": "Puma"
+  },
+  "real-142": {
+   "sponsor": [
+    "Novibet"
+   ],
+   "maker": "Capelli Sport"
+  },
+  "real-72": {
+   "sponsor": [
+    "Betano"
+   ],
+   "maker": "Hummel"
+  },
+  "real-73": {
+   "sponsor": [
+    "Unibet"
+   ],
+   "maker": "Adidas"
+  },
+  "real-74": {
+   "sponsor": [
+    "Sydbank"
+   ],
+   "maker": "Puma"
+  },
+  "real-75": {
+   "sponsor": [
+    "DHL"
+   ],
+   "maker": "Nike"
+  },
+  "real-80": {
+   "sponsor": [
+    "Sydjysk Sparekasse",
+    "Davidsen"
+   ],
+   "maker": "Hummel"
+  },
+  "real-54": {
+   "sponsor": [],
+   "maker": "Puma"
+  },
+  "real-56": {
+   "sponsor": [],
+   "maker": "Puma"
+  },
+  "real-57": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-58": {
+   "sponsor": [],
+   "maker": "Jako"
+  },
+  "real-59": {
+   "sponsor": [
+    "Tipsport"
+   ],
+   "maker": "Nike"
+  },
+  "real-60": {
+   "sponsor": [
+    "Doosan"
+   ],
+   "maker": "Macron"
+  },
+  "real-63": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-69": {
+   "sponsor": [],
+   "maker": "Castore"
+  },
+  "real-44": {
+   "sponsor": [
+    "PSK"
+   ],
+   "maker": "Castore"
+  },
+  "real-205": {
+   "sponsor": [
+    "SpareBank 1 NN"
+   ],
+   "maker": "Puma"
+  },
+  "real-394": {
+   "sponsor": [
+    "FavBet"
+   ],
+   "maker": "Puma"
+  },
+  "real-71": {
+   "sponsor": [
+    "Ceres",
+    "Arbejdernes Landsbank"
+   ],
+   "maker": "Craft"
+  },
+  "real-70": {
+   "sponsor": [
+    "ComeOn"
+   ],
+   "maker": "Hummel"
+  },
+  "real-76": {
+   "sponsor": [
+    "Magasin du Nord",
+    "Sparekassen"
+   ],
+   "maker": "Select"
+  },
+  "real-77": {
+   "sponsor": [
+    "Albani"
+   ],
+   "maker": "Hummel"
+  },
+  "real-78": {
+   "sponsor": [
+    "Verdo",
+    "Sparekassen Kronjylland"
+   ],
+   "maker": "Puma"
+  },
+  "real-79": {
+   "sponsor": [
+    "Jysk"
+   ],
+   "maker": "Adidas"
+  },
+  "real-81": {
+   "sponsor": [
+    "Skanlux"
+   ],
+   "maker": "Capelli Sport"
+  },
+  "real-24": {
+   "sponsor": [
+    "Napoleon Score"
+   ],
+   "maker": "Kipsta"
+  },
+  "real-21": {
+   "sponsor": [
+    "Golden Palace News",
+    "Wanty"
+   ],
+   "maker": "Puma"
+  },
+  "real-26": {
+   "sponsor": [
+    "Maruhan",
+    "DMM.com"
+   ],
+   "maker": "Olympic Sportswear"
+  },
+  "real-18": {
+   "sponsor": [
+    "Soudal"
+   ],
+   "maker": "Nike"
+  },
+  "real-29": {
+   "sponsor": [
+    "Lamett",
+    "Elindus"
+   ],
+   "maker": "Patrick"
+  },
+  "real-294": {
+   "sponsor": [
+    "Bevvy.com"
+   ],
+   "maker": "Reebok"
+  },
+  "real-6": {
+   "sponsor": [
+    "Cashpoint"
+   ],
+   "maker": "Jako"
+  },
+  "real-8": {
+   "sponsor": [
+    "Oberbank"
+   ],
+   "maker": "Hummel"
+  },
+  "real-9": {
+   "sponsor": [
+    "Eggerglas"
+   ],
+   "maker": "Adidas"
+  },
+  "real-10": {
+   "sponsor": [
+    "CATL"
+   ],
+   "maker": "Puma"
+  },
+  "real-11": {
+   "sponsor": [
+    "RZ Ökostrom"
+   ],
+   "maker": "Adidas"
+  },
+  "real-138": {
+   "sponsor": [
+    "Tutu Deals"
+   ],
+   "maker": "Erima"
+  },
+  "real-140": {
+   "sponsor": [
+    "Novibet"
+   ],
+   "maker": "Nike"
+  },
+  "real-141": {
+   "sponsor": [
+    "Aktor"
+   ],
+   "maker": "Nike"
+  },
+  "real-143": {
+   "sponsor": [
+    "Venetis Bakery"
+   ],
+   "maker": "Erima"
+  },
+  "real-145": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Erreà"
+  },
+  "real-150": {
+   "sponsor": [
+    "Novibet"
+   ],
+   "maker": "Erreà"
+  },
+  "real-151": {
+   "sponsor": [
+    "Elabet"
+   ],
+   "maker": "Admiral"
+  },
+  "real-364": {
+   "sponsor": [
+    "Todini Costruzioni"
+   ],
+   "maker": "Puma"
+  },
+  "real-372": {
+   "sponsor": [],
+   "maker": "Adidas"
+  },
+  "real-351": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-352": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-354": {
+   "sponsor": [
+    "Otto's"
+   ],
+   "maker": "Erreà"
+  },
+  "real-357": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-358": {
+   "sponsor": [],
+   "maker": "Puma"
+  },
+  "real-61": {
+   "sponsor": [],
+   "maker": "Puma"
+  },
+  "real-65": {
+   "sponsor": [],
+   "maker": "Joma"
+  },
+  "real-220": {
+   "sponsor": [
+    "ROB-HUT"
+   ],
+   "maker": "Puma"
+  },
+  "real-221": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Macron"
+  },
+  "real-222": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Reebok"
+  },
+  "real-223": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Macron"
+  },
+  "real-224": {
+   "sponsor": [
+    "Imperium Truck"
+   ],
+   "maker": "4F"
+  },
+  "real-226": {
+   "sponsor": [
+    "Plus500"
+   ],
+   "maker": "Adidas"
+  },
+  "real-227": {
+   "sponsor": [
+    "Lublin"
+   ],
+   "maker": "Macron"
+  },
+  "real-228": {
+   "sponsor": [
+    "Lebull"
+   ],
+   "maker": "4F"
+  },
+  "real-229": {
+   "sponsor": [
+    "Port Szczecin"
+   ],
+   "maker": "Capelli Sport"
+  },
+  "real-230": {
+   "sponsor": [
+    "Enea"
+   ],
+   "maker": "Adidas"
+  },
+  "real-231": {
+   "sponsor": [
+    "Hisense"
+   ],
+   "maker": "Adidas"
+  },
+  "real-232": {
+   "sponsor": [
+    "Zdrovo"
+   ],
+   "maker": "Macron"
+  },
+  "real-233": {
+   "sponsor": [
+    "Newport"
+   ],
+   "maker": "Macron"
+  },
+  "real-234": {
+   "sponsor": [
+    "BrainMax"
+   ],
+   "maker": "Adidas"
+  },
+  "real-235": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Kappa"
+  },
+  "real-236": {
+   "sponsor": [
+    "Orlen"
+   ],
+   "maker": "Adidas"
+  },
+  "real-237": {
+   "sponsor": [
+    "KGHM"
+   ],
+   "maker": "Nike"
+  },
+  "real-45": {
+   "sponsor": [
+    "Kömmerling"
+   ],
+   "maker": "Alpas"
+  },
+  "real-46": {
+   "sponsor": [
+    "Tommy"
+   ],
+   "maker": "Adidas"
+  },
+  "real-47": {
+   "sponsor": [
+    "Favbet"
+   ],
+   "maker": "Joma"
+  },
+  "real-48": {
+   "sponsor": [
+    "Germania"
+   ],
+   "maker": "Joma"
+  },
+  "real-49": {
+   "sponsor": [
+    "Favbet"
+   ],
+   "maker": "Macron"
+  },
+  "real-50": {
+   "sponsor": [
+    "Mészáros"
+   ],
+   "maker": "2Rule"
+  },
+  "real-52": {
+   "sponsor": [
+    "BURAI"
+   ],
+   "maker": "Macron"
+  },
+  "real-53": {
+   "sponsor": [
+    "Belupo"
+   ],
+   "maker": "Jako"
+  },
+  "real-300": {
+   "sponsor": [],
+   "maker": "Adidas"
+  },
+  "real-305": {
+   "sponsor": [],
+   "maker": "Kappa"
+  },
+  "real-307": {
+   "sponsor": [],
+   "maker": "Masita"
+  },
+  "real-304": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-312": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-309": {
+   "sponsor": [],
+   "maker": "Capelli Sport"
+  },
+  "real-310": {
+   "sponsor": [],
+   "maker": "Capelli Sport"
+  },
+  "real-204": {
+   "sponsor": [
+    "Sparebanken Møre"
+   ],
+   "maker": "Umbro"
+  },
+  "real-206": {
+   "sponsor": [
+    "OBOS"
+   ],
+   "maker": "Craft"
+  },
+  "real-207": {
+   "sponsor": [
+    "OBOS"
+   ],
+   "maker": "Puma"
+  },
+  "real-208": {
+   "sponsor": [
+    "Sparebanken Norge"
+   ],
+   "maker": "Macron"
+  },
+  "real-209": {
+   "sponsor": [
+    "OBOS"
+   ],
+   "maker": "Hummel"
+  },
+  "real-210": {
+   "sponsor": [
+    "SpareBank 1 Nordmøre"
+   ],
+   "maker": "Puma"
+  },
+  "real-211": {
+   "sponsor": [
+    "Romerike Sparebank"
+   ],
+   "maker": "Puma"
+  },
+  "real-212": {
+   "sponsor": [
+    "Sparebanken Møre"
+   ],
+   "maker": "Adidas"
+  },
+  "real-213": {
+   "sponsor": [
+    "SpareBank 1 SMN"
+   ],
+   "maker": "Adidas"
+  },
+  "real-214": {
+   "sponsor": [
+    "Sparebanken Norge"
+   ],
+   "maker": "Nike"
+  },
+  "real-215": {
+   "sponsor": [
+    "Jotun"
+   ],
+   "maker": "Macron"
+  },
+  "real-216": {
+   "sponsor": [
+    "Borregaard"
+   ],
+   "maker": "Hummel"
+  },
+  "real-217": {
+   "sponsor": [
+    "SpareBank 1 NN"
+   ],
+   "maker": "Select"
+  },
+  "real-218": {
+   "sponsor": [
+    "Lyse"
+   ],
+   "maker": "Diadora"
+  },
+  "real-219": {
+   "sponsor": [
+    "OBOS"
+   ],
+   "maker": "Adidas"
+  },
+  "real-334": {
+   "sponsor": [
+    "Truecaller"
+   ],
+   "maker": "Nike"
+  },
+  "real-335": {
+   "sponsor": [
+    "BRA Bygg"
+   ],
+   "maker": "Puma"
+  },
+  "real-336": {
+   "sponsor": [
+    "Helmia"
+   ],
+   "maker": "Nike"
+  },
+  "real-337": {
+   "sponsor": [
+    "Mobill Parkering"
+   ],
+   "maker": "Adidas"
+  },
+  "real-338": {
+   "sponsor": [
+    "ITS Indeship"
+   ],
+   "maker": "Select"
+  },
+  "real-339": {
+   "sponsor": [
+    "Jonab"
+   ],
+   "maker": "Macron"
+  },
+  "real-340": {
+   "sponsor": [
+    "Projob"
+   ],
+   "maker": "Craft"
+  },
+  "real-341": {
+   "sponsor": [
+    "Bredbandsval.se"
+   ],
+   "maker": "Nike"
+  },
+  "real-342": {
+   "sponsor": [
+    "Sparbanken Sjuhärad"
+   ],
+   "maker": "Umbro"
+  },
+  "real-343": {
+   "sponsor": [],
+   "maker": "Craft"
+  },
+  "real-344": {
+   "sponsor": [
+    "ByggConstruct"
+   ],
+   "maker": "Select"
+  },
+  "real-345": {
+   "sponsor": [
+    "Mjlti Bygg"
+   ],
+   "maker": "Select"
+  },
+  "real-346": {
+   "sponsor": [
+    "Oatly"
+   ],
+   "maker": "Puma"
+  },
+  "real-347": {
+   "sponsor": [
+    "Mellby Gård"
+   ],
+   "maker": "Macron"
+  },
+  "real-348": {
+   "sponsor": [
+    "Hitachi"
+   ],
+   "maker": "Puma"
+  },
+  "real-349": {
+   "sponsor": [
+    "Ntex"
+   ],
+   "maker": "Umbro"
+  },
+  "real-256": {
+   "sponsor": [
+    "Vlad Cazino"
+   ],
+   "maker": "Macron"
+  },
+  "real-257": {
+   "sponsor": [
+    "Don"
+   ],
+   "maker": "Nike"
+  },
+  "real-259": {
+   "sponsor": [
+    "Unibet"
+   ],
+   "maker": "Adidas"
+  },
+  "real-260": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Puma"
+  },
+  "real-261": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Kappa"
+  },
+  "real-262": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Adidas"
+  },
+  "real-264": {
+   "sponsor": [
+    "Betano"
+   ],
+   "maker": "Nike"
+  },
+  "real-265": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Nike"
+  },
+  "real-266": {
+   "sponsor": [
+    "MOL"
+   ],
+   "maker": "2Rule"
+  },
+  "real-267": {
+   "sponsor": [
+    "Mr Bit"
+   ],
+   "maker": "Macron"
+  },
+  "real-268": {
+   "sponsor": [
+    "Mr Bit"
+   ],
+   "maker": "Adidas"
+  },
+  "real-270": {
+   "sponsor": [
+    "Favbet"
+   ],
+   "maker": "Nike"
+  },
+  "real-271": {
+   "sponsor": [
+    "Superbet"
+   ],
+   "maker": "Puma"
+  },
+  "real-269": {
+   "sponsor": [
+    "Diószegi"
+   ],
+   "maker": "Adidas"
+  },
+  "real-30": {
+   "sponsor": [
+    "efbet"
+   ],
+   "maker": "Jako"
+  },
+  "real-31": {
+   "sponsor": [
+    "WinBet"
+   ],
+   "maker": "Macron"
+  },
+  "real-32": {
+   "sponsor": [
+    "WinBet"
+   ],
+   "maker": "Erima"
+  },
+  "real-33": {
+   "sponsor": [
+    "efbet"
+   ],
+   "maker": "Jako"
+  },
+  "real-34": {
+   "sponsor": [
+    "WinBet"
+   ],
+   "maker": "Macron"
+  },
+  "real-35": {
+   "sponsor": [
+    "Armeets"
+   ],
+   "maker": "Macron"
+  },
+  "real-37": {
+   "sponsor": [
+    "PalmsBet"
+   ],
+   "maker": "Adidas"
+  },
+  "real-38": {
+   "sponsor": [
+    "WinBet"
+   ],
+   "maker": "Joma"
+  },
+  "real-39": {
+   "sponsor": [
+    "8888.bg"
+   ],
+   "maker": "Macron"
+  },
+  "real-40": {
+   "sponsor": [
+    "efbet"
+   ],
+   "maker": "Jako"
+  },
+  "real-41": {
+   "sponsor": [
+    "8888.bg"
+   ],
+   "maker": "Uhlsport"
+  },
+  "real-42": {
+   "sponsor": [
+    "bet365"
+   ],
+   "maker": "Joma"
+  },
+  "real-43": {
+   "sponsor": [
+    "efbet"
+   ],
+   "maker": "Jako"
+  },
+  "real-36": {
+   "sponsor": [],
+   "maker": "Erima"
+  },
+  "real-152": {
+   "sponsor": [
+    "Geshem"
+   ],
+   "maker": "BJR"
+  },
+  "real-153": {
+   "sponsor": [
+    "Victory"
+   ],
+   "maker": "Umbro"
+  },
+  "real-155": {
+   "sponsor": [
+    "Allon Ventures"
+   ],
+   "maker": "Legea"
+  },
+  "real-156": {
+   "sponsor": [
+    "Mivne"
+   ],
+   "maker": "Lotto"
+  },
+  "real-158": {
+   "sponsor": [
+    "IBI"
+   ],
+   "maker": "Nike"
+  },
+  "real-159": {
+   "sponsor": [
+    "White-Sakhnin"
+   ],
+   "maker": "Diadora"
+  },
+  "real-160": {
+   "sponsor": [
+    "Ituran"
+   ],
+   "maker": "Le Coq Sportif"
+  },
+  "real-161": {
+   "sponsor": [
+    "Yochelman"
+   ],
+   "maker": "Le Coq Sportif"
+  },
+  "real-162": {
+   "sponsor": [
+    "Volvo"
+   ],
+   "maker": "Adidas"
+  },
+  "real-163": {
+   "sponsor": [
+    "Sea Breeze"
+   ],
+   "maker": "Lotto"
+  },
+  "real-165": {
+   "sponsor": [
+    "Pelephone"
+   ],
+   "maker": "Puma"
+  },
+  "real-382": {
+   "sponsor": [
+    "GG.BET"
+   ],
+   "maker": "New Balance"
+  },
+  "real-383": {
+   "sponsor": [
+    "Epicentr"
+   ],
+   "maker": "Bavovna"
+  },
+  "real-384": {
+   "sponsor": [
+    "Whitebit"
+   ],
+   "maker": "Adidas"
+  },
+  "real-385": {
+   "sponsor": [
+    "betking"
+   ],
+   "maker": "Kelme"
+  },
+  "real-386": {
+   "sponsor": [
+    "Lvivske"
+   ],
+   "maker": "Nike"
+  },
+  "real-387": {
+   "sponsor": [
+    "Svitanok"
+   ],
+   "maker": "Nike"
+  },
+  "real-388": {
+   "sponsor": [
+    "Rudomain"
+   ],
+   "maker": "Skidan"
+  },
+  "real-389": {
+   "sponsor": [
+    "FavBet"
+   ],
+   "maker": "Macron"
+  },
+  "real-391": {
+   "sponsor": [
+    "betking"
+   ],
+   "maker": "Buntar"
+  },
+  "real-392": {
+   "sponsor": [
+    "FavBet"
+   ],
+   "maker": "Jako"
+  },
+  "real-393": {
+   "sponsor": [
+    "BGV Group"
+   ],
+   "maker": "Nike"
+  },
+  "real-395": {
+   "sponsor": [],
+   "maker": "Puma"
+  },
+  "real-381": {
+   "sponsor": [],
+   "maker": "Kelme"
+  },
+  "real-272": {
+   "sponsor": [
+    "Akhmat"
+   ],
+   "maker": "Joma"
+  },
+  "real-273": {
+   "sponsor": [
+    "Fonbet"
+   ],
+   "maker": "In-house"
+  },
+  "real-274": {
+   "sponsor": [
+    "Rostec"
+   ],
+   "maker": "Jako"
+  },
+  "real-275": {
+   "sponsor": [
+    "R-Pharm"
+   ],
+   "maker": "Primera"
+  },
+  "real-276": {
+   "sponsor": [
+    "Magnit"
+   ],
+   "maker": "In-house"
+  },
+  "real-277": {
+   "sponsor": [
+    "BetBoom"
+   ],
+   "maker": "Bosco"
+  },
+  "real-278": {
+   "sponsor": [
+    "Winline"
+   ],
+   "maker": "In-house"
+  },
+  "real-279": {
+   "sponsor": [
+    "EcoGas"
+   ],
+   "maker": "Primera"
+  },
+  "real-280": {
+   "sponsor": [
+    "Fonbet"
+   ],
+   "maker": "Puma"
+  },
+  "real-282": {
+   "sponsor": [
+    "Fonbet"
+   ],
+   "maker": "Kelme"
+  },
+  "real-283": {
+   "sponsor": [
+    "RZD"
+   ],
+   "maker": "In-house"
+  },
+  "real-285": {
+   "sponsor": [
+    "Kazanorgsintez"
+   ],
+   "maker": "In-house"
+  },
+  "real-286": {
+   "sponsor": [
+    "Lukoil"
+   ],
+   "maker": "Jögel"
+  },
+  "real-287": {
+   "sponsor": [
+    "Gazprom"
+   ],
+   "maker": "Jögel"
+  },
+  "real-355": {
+   "sponsor": [],
+   "maker": "Macron"
+  },
+  "real-356": {
+   "sponsor": [
+    "St.Galler KB"
+   ],
+   "maker": "Puma"
+  },
+  "real-359": {
+   "sponsor": [],
+   "maker": "Castore"
+  },
+  "real-360": {
+   "sponsor": [],
+   "maker": "Adidas"
+  },
+  "real-68": {
+   "sponsor": [],
+   "maker": "Adidas"
+  }
+ },
+ "home": {
+  "real-82": [
+   "#e41b23",
+   "#111111",
+   "stripes"
+  ],
+  "real-83": [
+   "#ef0107",
+   "#ffffff",
+   "sleeves"
+  ],
+  "real-84": [
+   "#670e36",
+   "#95bfe5",
+   "sleeves"
+  ],
+  "real-85": [
+   "#e30613",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-86": [
+   "#0057b8",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-87": [
+   "#034694",
+   "#ffffff",
+   "solid"
+  ],
+  "real-88": [
+   "#6cb4e4",
+   "#0d2b56",
+   "solid"
+  ],
+  "real-89": [
+   "#1b458f",
+   "#c4122e",
+   "stripes"
+  ],
+  "real-90": [
+   "#003399",
+   "#ffffff",
+   "solid"
+  ],
+  "real-91": [
+   "#f4f4f4",
+   "#111111",
+   "solid"
+  ],
+  "real-92": [
+   "#f5a21a",
+   "#111111",
+   "solid"
+  ],
+  "real-93": [
+   "#0b3d91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-94": [
+   "#f4f4f4",
+   "#1d428a",
+   "solid"
+  ],
+  "real-95": [
+   "#c8102e",
+   "#ffffff",
+   "solid"
+  ],
+  "real-96": [
+   "#6cabdd",
+   "#ffffff",
+   "solid"
+  ],
+  "real-97": [
+   "#da291c",
+   "#ffffff",
+   "solid"
+  ],
+  "real-98": [
+   "#111111",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-99": [
+   "#e53233",
+   "#ffffff",
+   "solid"
+  ],
+  "real-100": [
+   "#e2262a",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-101": [
+   "#f4f4f4",
+   "#132257",
+   "solid"
+  ],
+  "real-314": [
+   "#ee2523",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-315": [
+   "#cb3524",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-316": [
+   "#d91a21",
+   "#0a1f44",
+   "solid"
+  ],
+  "real-317": [
+   "#8ac3ee",
+   "#ffffff",
+   "solid"
+  ],
+  "real-318": [
+   "#0b4aa2",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-319": [
+   "#0b3c8c",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-320": [
+   "#f4f4f4",
+   "#00a651",
+   "sash"
+  ],
+  "real-321": [
+   "#a50044",
+   "#004d98",
+   "stripes"
+  ],
+  "real-322": [
+   "#0a529c",
+   "#ffffff",
+   "solid"
+  ],
+  "real-323": [
+   "#b4122a",
+   "#1b4f9c",
+   "stripes"
+  ],
+  "real-325": [
+   "#1d69bf",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-326": [
+   "#2b9928",
+   "#ffffff",
+   "solid"
+  ],
+  "real-327": [
+   "#f4f4f4",
+   "#e30613",
+   "sash"
+  ],
+  "real-328": [
+   "#00954c",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-329": [
+   "#f4f4f4",
+   "#febe10",
+   "solid"
+  ],
+  "real-330": [
+   "#0067b1",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-331": [
+   "#f4f4f4",
+   "#d4001f",
+   "solid"
+  ],
+  "real-332": [
+   "#f4f4f4",
+   "#111111",
+   "solid"
+  ],
+  "real-333": [
+   "#fbe32a",
+   "#1a3f8f",
+   "solid"
+  ],
+  "real-120": [
+   "#f4f4f4",
+   "#ed1c24",
+   "solid"
+  ],
+  "real-121": [
+   "#e30613",
+   "#ffffff",
+   "solid"
+  ],
+  "real-122": [
+   "#c3141e",
+   "#ffffff",
+   "solid"
+  ],
+  "real-123": [
+   "#e32221",
+   "#111111",
+   "solid"
+  ],
+  "real-124": [
+   "#dc052d",
+   "#ffffff",
+   "solid"
+  ],
+  "real-125": [
+   "#fde100",
+   "#111111",
+   "solid"
+  ],
+  "real-126": [
+   "#f4f4f4",
+   "#00873d",
+   "solid"
+  ],
+  "real-128": [
+   "#c8102e",
+   "#00833e",
+   "stripes"
+  ],
+  "real-129": [
+   "#004d9d",
+   "#ffffff",
+   "solid"
+  ],
+  "real-130": [
+   "#f4f4f4",
+   "#005ca9",
+   "solid"
+  ],
+  "real-131": [
+   "#f4f4f4",
+   "#dd0741",
+   "solid"
+  ],
+  "real-132": [
+   "#d4001f",
+   "#ffffff",
+   "solid"
+  ],
+  "real-135": [
+   "#1d9053",
+   "#ffffff",
+   "solid"
+  ],
+  "real-136": [
+   "#165aa4",
+   "#ffffff",
+   "solid"
+  ],
+  "real-137": [
+   "#f4f4f4",
+   "#e32219",
+   "band"
+  ],
+  "real-166": [
+   "#fb090b",
+   "#111111",
+   "stripes"
+  ],
+  "real-167": [
+   "#e3022c",
+   "#ffffff",
+   "solid"
+  ],
+  "real-168": [
+   "#6a2c91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-170": [
+   "#1e71b8",
+   "#111111",
+   "stripes"
+  ],
+  "real-171": [
+   "#a1122d",
+   "#0a3d8f",
+   "stripes"
+  ],
+  "real-176": [
+   "#0068a8",
+   "#111111",
+   "stripes"
+  ],
+  "real-177": [
+   "#f4f4f4",
+   "#111111",
+   "stripes"
+  ],
+  "real-178": [
+   "#f4f4f4",
+   "#1c3a7a",
+   "solid"
+  ],
+  "real-179": [
+   "#87d8f7",
+   "#ffffff",
+   "solid"
+  ],
+  "real-180": [
+   "#12a0d7",
+   "#ffffff",
+   "solid"
+  ],
+  "real-181": [
+   "#861d19",
+   "#ffffff",
+   "solid"
+  ],
+  "real-182": [
+   "#ffd100",
+   "#c8102e",
+   "stripes"
+  ],
+  "real-183": [
+   "#0ea150",
+   "#111111",
+   "stripes"
+  ],
+  "real-184": [
+   "#f4f4f4",
+   "#111111",
+   "stripes"
+  ],
+  "real-102": [
+   "#004ca1",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-104": [
+   "#111111",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-105": [
+   "#01569e",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-106": [
+   "#f68111",
+   "#111111",
+   "solid"
+  ],
+  "real-107": [
+   "#34244b",
+   "#ffffff",
+   "solid"
+  ],
+  "real-108": [
+   "#e01e13",
+   "#ffffff",
+   "solid"
+  ],
+  "real-110": [
+   "#d71920",
+   "#ffd100",
+   "stripes"
+  ],
+  "real-111": [
+   "#d71920",
+   "#111111",
+   "stripes"
+  ],
+  "real-112": [
+   "#f4f4f4",
+   "#1c3f94",
+   "solid"
+  ],
+  "real-113": [
+   "#f4f4f4",
+   "#2faee0",
+   "solid"
+  ],
+  "real-115": [
+   "#004170",
+   "#da291c",
+   "vband"
+  ],
+  "real-118": [
+   "#e61e24",
+   "#ffffff",
+   "solid"
+  ],
+  "real-119": [
+   "#e03125",
+   "#111111",
+   "solid"
+  ],
+  "real-289": [
+   "#00843d",
+   "#f4f4f4",
+   "hoops"
+  ],
+  "real-297": [
+   "#1b458f",
+   "#ffffff",
+   "solid"
+  ],
+  "real-253": [
+   "#e83030",
+   "#ffffff",
+   "solid"
+  ],
+  "real-247": [
+   "#003c88",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-254": [
+   "#00875a",
+   "#f4f4f4",
+   "hoops"
+  ],
+  "real-188": [
+   "#f4f4f4",
+   "#d2122e",
+   "vband"
+  ],
+  "real-198": [
+   "#ed1c24",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-193": [
+   "#e2001a",
+   "#f4f4f4",
+   "halves"
+  ],
+  "real-370": [
+   "#fcdf03",
+   "#00205b",
+   "stripes"
+  ],
+  "real-371": [
+   "#ffb000",
+   "#a90432",
+   "halves"
+  ],
+  "real-365": [
+   "#111111",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-313": [
+   "#d11a2a",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-305": [
+   "#111111",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-147": [
+   "#e4002b",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-148": [
+   "#111111",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-394": [
+   "#ff6a13",
+   "#111111",
+   "stripes"
+  ],
+  "real-55": [
+   "#9b1b30",
+   "#ffffff",
+   "solid"
+  ],
+  "real-69": [
+   "#ed1a2e",
+   "#f4f4f4",
+   "halves"
+  ],
+  "real-351": [
+   "#d4001f",
+   "#0a3d8f",
+   "halves"
+  ],
+  "real-350": [
+   "#ffd100",
+   "#111111",
+   "solid"
+  ],
+  "real-346": [
+   "#008ecb",
+   "#ffffff",
+   "solid"
+  ],
+  "real-22": [
+   "#5a2d81",
+   "#ffffff",
+   "solid"
+  ],
+  "real-44": [
+   "#0a4da2",
+   "#ffffff",
+   "solid"
+  ],
+  "real-200": [
+   "#0a4a9d",
+   "#f4f4f4",
+   "stripes"
+  ],
+  "real-195": [
+   "#e30613",
+   "#ffd100",
+   "stripes"
+  ],
+  "real-191": [
+   "#e5021a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-252": [
+   "#d71920",
+   "#ffffff",
+   "solid"
+  ],
+  "real-28": [
+   "#ffd100",
+   "#0b4ea2",
+   "stripes"
+  ],
+  "real-103": [
+   "#ffffff",
+   "#e51e25",
+   "sash"
+  ],
+  "real-109": [
+   "#6ec1e4",
+   "#13244a",
+   "solid"
+  ],
+  "real-114": [
+   "#0b0f2b",
+   "#7fc4e8",
+   "solid"
+  ],
+  "real-116": [
+   "#f2c200",
+   "#d11a2a",
+   "stripes"
+  ],
+  "real-117": [
+   "#0b8fd8",
+   "#ffffff",
+   "solid"
+  ],
+  "real-127": [
+   "#111111",
+   "#e1000f",
+   "solid"
+  ],
+  "real-133": [
+   "#0a3c8a",
+   "#111111",
+   "stripes"
+  ],
+  "real-134": [
+   "#111111",
+   "#ffffff",
+   "solid"
+  ],
+  "real-169": [
+   "#8e1f2f",
+   "#f0a500",
+   "solid"
+  ],
+  "real-172": [
+   "#ae0723",
+   "#0b2a5b",
+   "stripes"
+  ],
+  "real-173": [
+   "#1d5fb0",
+   "#ffffff",
+   "solid"
+  ],
+  "real-174": [
+   "#ffd100",
+   "#004293",
+   "stripes"
+  ],
+  "real-175": [
+   "#ad191a",
+   "#0b2a5b",
+   "halves"
+  ],
+  "real-185": [
+   "#111111",
+   "#ff6a00",
+   "solid"
+  ],
+  "real-324": [
+   "#2574ba",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-12": [
+   "#1f8f3a",
+   "#111111",
+   "stripes"
+  ],
+  "real-13": [
+   "#0067b1",
+   "#111111",
+   "hoops"
+  ],
+  "real-14": [
+   "#0451a0",
+   "#ffffff",
+   "solid"
+  ],
+  "real-15": [
+   "#024d9d",
+   "#ffffff",
+   "solid"
+  ],
+  "real-16": [
+   "#ca2128",
+   "#ffffff",
+   "solid"
+  ],
+  "real-17": [
+   "#ecba45",
+   "#d11a2a",
+   "solid"
+  ],
+  "real-23": [
+   "#d31929",
+   "#ffffff",
+   "solid"
+  ],
+  "real-24": [
+   "#111111",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-27": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-288": [
+   "#e21b22",
+   "#ffffff",
+   "solid"
+  ],
+  "real-290": [
+   "#002159",
+   "#ffffff",
+   "solid"
+  ],
+  "real-291": [
+   "#fe6700",
+   "#111111",
+   "solid"
+  ],
+  "real-292": [
+   "#1b2a5e",
+   "#ffffff",
+   "solid"
+  ],
+  "real-293": [
+   "#931f2f",
+   "#ffffff",
+   "solid"
+  ],
+  "real-294": [
+   "#038347",
+   "#ffffff",
+   "sleeves"
+  ],
+  "real-295": [
+   "#1b4f9c",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-296": [
+   "#f4a504",
+   "#7b1d3a",
+   "band"
+  ],
+  "real-298": [
+   "#0a3d91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-299": [
+   "#111111",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-0": [
+   "#4d227f",
+   "#ffffff",
+   "solid"
+  ],
+  "real-1": [
+   "#cc0c0f",
+   "#ffffff",
+   "solid"
+  ],
+  "real-2": [
+   "#111111",
+   "#ffffff",
+   "solid"
+  ],
+  "real-3": [
+   "#0b8a3e",
+   "#ffffff",
+   "solid"
+  ],
+  "real-4": [
+   "#ffffff",
+   "#d11a2a",
+   "solid"
+  ],
+  "real-7": [
+   "#111111",
+   "#ffffff",
+   "solid"
+  ],
+  "real-8": [
+   "#0a7d4a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-9": [
+   "#2392ce",
+   "#ffffff",
+   "solid"
+  ],
+  "real-10": [
+   "#009b46",
+   "#ffffff",
+   "solid"
+  ],
+  "real-353": [
+   "#ffffff",
+   "#111111",
+   "solid"
+  ],
+  "real-354": [
+   "#02417f",
+   "#ffffff",
+   "solid"
+  ],
+  "real-355": [
+   "#ed2121",
+   "#ffffff",
+   "solid"
+  ],
+  "real-356": [
+   "#027d3f",
+   "#ffffff",
+   "solid"
+  ],
+  "real-357": [
+   "#c8070a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-359": [
+   "#ffffff",
+   "#1b3f8f",
+   "solid"
+  ],
+  "real-361": [
+   "#672331",
+   "#ffffff",
+   "solid"
+  ],
+  "real-139": [
+   "#ffd100",
+   "#111111",
+   "stripes"
+  ],
+  "real-140": [
+   "#f9ce10",
+   "#111111",
+   "solid"
+  ],
+  "real-142": [
+   "#002658",
+   "#ffffff",
+   "solid"
+  ],
+  "real-149": [
+   "#00863d",
+   "#ffffff",
+   "solid"
+  ],
+  "real-71": [
+   "#ffffff",
+   "#0a2a6c",
+   "solid"
+  ],
+  "real-72": [
+   "#f4e400",
+   "#0b2f8f",
+   "solid"
+  ],
+  "real-73": [
+   "#ffffff",
+   "#0d2bb8",
+   "solid"
+  ],
+  "real-75": [
+   "#fef400",
+   "#111111",
+   "solid"
+  ],
+  "real-81": [
+   "#0f8a4b",
+   "#ffffff",
+   "solid"
+  ],
+  "real-56": [
+   "#2a8722",
+   "#ffffff",
+   "solid"
+  ],
+  "real-57": [
+   "#ffffff",
+   "#01609e",
+   "solid"
+  ],
+  "real-60": [
+   "#d6001c",
+   "#0b2f8f",
+   "solid"
+  ],
+  "real-63": [
+   "#0e7a43",
+   "#ffffff",
+   "solid"
+  ],
+  "real-187": [
+   "#d6001c",
+   "#ffffff",
+   "solid"
+  ],
+  "real-192": [
+   "#d6001c",
+   "#ffffff",
+   "solid"
+  ],
+  "real-190": [
+   "#0e7a3a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-197": [
+   "#1d4fa3",
+   "#ffffff",
+   "solid"
+  ],
+  "real-189": [
+   "#d11a2a",
+   "#111111",
+   "hoops"
+  ],
+  "real-194": [
+   "#f2c200",
+   "#0e7a3a",
+   "solid"
+  ],
+  "real-199": [
+   "#f2c200",
+   "#0b3d91",
+   "solid"
+  ],
+  "real-255": [
+   "#ffffff",
+   "#111111",
+   "solid"
+  ],
+  "real-248": [
+   "#f2c200",
+   "#0b3d91",
+   "solid"
+  ],
+  "real-249": [
+   "#d11a2a",
+   "#0b2f8f",
+   "stripes"
+  ],
+  "real-250": [
+   "#0e7a3a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-239": [
+   "#111111",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-242": [
+   "#0e7a3a",
+   "#d11a2a",
+   "solid"
+  ],
+  "real-240": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-379": [
+   "#7a1d3a",
+   "#4aa3df",
+   "stripes"
+  ],
+  "real-364": [
+   "#f58220",
+   "#0b2a5b",
+   "solid"
+  ],
+  "real-378": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-377": [
+   "#0e7a3a",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-374": [
+   "#f2c200",
+   "#d11a2a",
+   "stripes"
+  ],
+  "real-375": [
+   "#0b2a5b",
+   "#ffffff",
+   "solid"
+  ],
+  "real-362": [
+   "#f58220",
+   "#0e7a3a",
+   "stripes"
+  ],
+  "real-372": [
+   "#d11a2a",
+   "#111111",
+   "stripes"
+  ],
+  "real-369": [
+   "#7a1d6b",
+   "#f2c200",
+   "stripes"
+  ],
+  "real-373": [
+   "#d11a2a",
+   "#111111",
+   "stripes"
+  ],
+  "real-309": [
+   "#d11a2a",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-46": [
+   "#ffffff",
+   "#0a2a6c",
+   "solid"
+  ],
+  "real-47": [
+   "#ffffff",
+   "#0b3d91",
+   "solid"
+  ],
+  "real-226": [
+   "#ffffff",
+   "#0e7a3a",
+   "solid"
+  ],
+  "real-225": [
+   "#0b3d91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-223": [
+   "#f2c200",
+   "#d11a2a",
+   "stripes"
+  ],
+  "real-231": [
+   "#d11a2a",
+   "#0b2f8f",
+   "stripes"
+  ],
+  "real-220": [
+   "#d11a2a",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-235": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-340": [
+   "#0e7a3a",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-334": [
+   "#111111",
+   "#f2c200",
+   "stripes"
+  ],
+  "real-335": [
+   "#f2c200",
+   "#111111",
+   "solid"
+  ],
+  "real-342": [
+   "#f2c200",
+   "#111111",
+   "stripes"
+  ],
+  "real-343": [
+   "#0b3d91",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-345": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-205": [
+   "#f2c200",
+   "#111111",
+   "solid"
+  ],
+  "real-212": [
+   "#0b3d91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-214": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-213": [
+   "#ffffff",
+   "#111111",
+   "solid"
+  ],
+  "real-218": [
+   "#0b3d91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-211": [
+   "#f2c200",
+   "#111111",
+   "solid"
+  ],
+  "real-382": [
+   "#ffffff",
+   "#0b3d91",
+   "solid"
+  ],
+  "real-165": [
+   "#f2c200",
+   "#0b3d91",
+   "solid"
+  ],
+  "real-153": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-162": [
+   "#0e7a3a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-158": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-152": [
+   "#f2c200",
+   "#111111",
+   "solid"
+  ],
+  "real-154": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-163": [
+   "#f2c200",
+   "#111111",
+   "solid"
+  ],
+  "real-264": [
+   "#d11a2a",
+   "#0b3d91",
+   "solid"
+  ],
+  "real-257": [
+   "#7a1d3a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-271": [
+   "#0b3d91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-261": [
+   "#7a1d3a",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-260": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-262": [
+   "#ffffff",
+   "#111111",
+   "stripes"
+  ],
+  "real-40": [
+   "#0e7a3a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-37": [
+   "#0b3d91",
+   "#ffffff",
+   "solid"
+  ],
+  "real-34": [
+   "#d11a2a",
+   "#ffffff",
+   "solid"
+  ],
+  "real-35": [
+   "#0e7a3a",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-38": [
+   "#111111",
+   "#ffffff",
+   "stripes"
+  ],
+  "real-31": [
+   "#111111",
+   "#f2c200",
+   "stripes"
+  ],
+  "real-202": [
+   "#d11a2a",
+   "#ffffff",
+   "halves"
+  ],
+  "real-196": [
+   "#0e7a3a",
+   "#d11a2a",
+   "stripes"
+  ],
+  "real-59": [
+   "#111111",
+   "#4aa3df",
+   "halves"
+  ]
+ }
+}

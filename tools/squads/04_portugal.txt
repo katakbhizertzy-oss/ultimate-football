@@ -1,0 +1,4 @@
+247|Diogo Costa 99;Joao Mario 23,Kiwior 4,Bednarek 6,Moura 74;Alan Varela 22,Eustaquio 14,Gabri Veiga 20;Pepe 11,Samu 9,Borja Sainz 17;Claudio Ramos 1,Andre Silva 21,Froholdt 8,Pablo Rosario 25,Namaso 19
+252|Matheus 1;Victor Gomez 2,Paulo Oliveira 5,Vitor Carvalho 6,Sikou Niakate 4;Joao Moutinho 8,Ricardo Horta 21,Gorby 20;Gabri Martinez 10,Pau Victor 9,Roger Fernandes 17;Tiago Sa 12,Marvin Elimbi 3,Rodrigo Zalazar 7,Bruma 11,Mario Dorgeles 14
+253|Trubin 1;Bah 2,Otamendi 30,Lenglet 3,Dodi Lukebakio 11;Barrenechea 5,Fredrik Aursnes 8,Kokcu 10;Pavlidis 14,Rafa Silva 27,Prestianni 25;Samuel Soares 24,Tomas Araujo 44,Echeverri 9,Leandro Barreiro 18,Schjelderup 21
+254|Rui Silva 1;Fresneda 22,Debast 6,Goncalo Inacio 25,Maxi Araujo 20;Daniel Braganca 23,Joao Simoes 52,Pote 8;Catamo 10,Luis Suarez 97,Trincao 17;Kovacevic 13,Quaresma 72,Ioannidis 7,Nuno Santos 11,Matheus Reis 2

@@ -1,0 +1,18 @@
+13|Sommer;Siquet,Mechele,Ordonez,Han-beom Lee;Vanaken,Vetlesen,Tsawa;Forbs,Tresoldi,Vermant;Jackers,Coulibaly,Potts,Virgili,Diakhon
+44|Filipovic;Goda,McKenna,Perez Vinlof,Valincic;Misic,Stojkovic,Zajc;Orsic,Beljo,Kacavenda;Nevistic,Dominguez,Radeljic,Vidovic,Hoxha
+205|Haikin;Aleesami,Bjortuft,Gundersen,Bjorkan;Berg,Saltnes,Evjen;Hauge,Blomberg,Brynhildsen;Faye Lund,Nielsen,Brunstad Fet,Helmersen,Kitolano
+394|Riznyk;Karavaiev,Bondar,Matviyenko,Azarov;Ocheretko,Nazaryna,Marlon Gomes;Alisson Santana,Kaua Elias,Traore;Fesiun,Marlon Santos,Pedro Henrique,Kryskiv,Isaque
+69|Markovic;Vlcek,Zima,Holes,Jurasek;Provod,Sadilek,Schranz;Chytil,Chory,Ouanda;Domchak,Konecny,Diakite,Moses,Kubiak
+55|Surovcik;Kaderabek,Sorensen,Zeleny,Sevinsky;Haraslin,Karabec,Irving;Brunes,Singhateh,Vojta;Hegyi,Suchomel,Rynes,Eneme,Kuol
+7|Khudiakov;Balbo,Vallci,Petrovic,Koller;Gorenc Stankovic,Kiteishvili,Mamageishvili;Jatta,Weiper,Wlodarczyk;Helac,Mitchell,Soglo,Hodl,Beganovic
+28|Boets;Patris,Sykes,Havenaar,Khalaili;Zorgane,Schoofs,Olaru;P. David,K. Rodriguez,Florucz;Chambaere,Mac Allister,Van De Perre,Zeneli,Mofokeng
+347|Lundin;Svanberg,Pettersson,Miettinen,Hoffman;Kjaer,Nielsen,Granath;Youssef,Bergstrom,Samuelsen;Ahlstrand,Agnarsson,Tidstrand,Gustafson,Helge
+225|Mrozek;Gumny,Douglas,Skrzypczak,Yegbe;Kozubal,Murawski,Jagiello;Walemark,Ishak,Palma;Lis,Joao Moutinho,Joel Pereira,Sayyadmanesh,Rodriguez
+313|Matheus;Tebo,Luckassen,Veljkovic,Erakovic;Krunic,Ivanic,Elsnik;Bukari,Arnautovic,Katai;Gutesa,Seol,Stankovic,Bruno Duarte,Cham
+196|Crettaz;Fonville,Nuytinck,Kabar,Ouwejan;Monteiro,Nejasmic,Willumsson;Tadic,Chery,Linssen;Geneste,Storm,Lebreton,Sierhuis,Emre Mor
+37|Lukov;Makoun,Serafimov,Centelles,Maicon;Serginho,Mitkov,Trdin;Perea,Kusso,Reinaldo;Vutsov,Hevertton Santos,Soula,Oko-Flex,Everton Bala
+218|Belko;K. Haugen,Heggheim,Vevatne,Bjorshol;Askildsen,Bell,Bjordal;Botheim,Berisha,Christiansen;Ostbo,Roseth,Tripic,Kvia-Egeskog,D'Agostino
+71|Hansen;Carstensen,Tingager,Kahl,Rosler;Knudsen,Jonsson,Poulsen;Anderson,Badji,Serra;Hedenstad,Andersen,Molgaard,Arnstad,Bech
+2|Jungwirth;Andrade,Dibango,Mbuyamba,Bello;Horvath,Ljubicic,Flecker;Kalajdzic,Adeniran,Usor;Schillinger,Elfadli,Jorgensen,Schopf,Lang
+271|Sava;Romanchuk,Screciu,Stevanovic,Rus;Cicaldau,Mekvabishvili,Baluta;Baiaram,Etim,Nsimba;Popescu,Badelj,Bancu,Cretu,Matei
+357|Steffen;Bamert,Burgy,Burki,Fehr;Maier,Kait,Derbaci;Stewart,Labeau,Dursun;Spycher,Heule,Passavant,Matoshi,Roth

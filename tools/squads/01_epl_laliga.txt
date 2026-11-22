@@ -1,0 +1,41 @@
+# id | GK ; 4 DF ; 3 MF ; 3 FW ; 5 subs   (Nama Nomor)
+82|Petrovic 1;A. Smith 15,A. Silva 25,Diakite 21,Truffert 3;Tavernier 16,Cook 4,Christie 10;Kluivert 19,Evanilson 9,A. Rodriguez 24;Di Gregorio 13,Hill 33,Scott 8,Ouattara 11,Juanlu 22
+83|Raya 1;Timber 12,Saliba 2,Gabriel 6,Calafiori 33;Rice 41,Zubimendi 36,Odegaard 8;Saka 7,Gyokeres 14,Martinelli 11;Kepa 13,Mosquera 3,B. Guimaraes,Eze 10,Havertz 29
+84|Suzuki 1;Cash 2,Mings 5,P. Torres 14,Maatsen 22;Kamara 8,Goretzka 27,McGinn 7;Garnacho 17,N. Jackson 11,Bailey 31;Bizot 40,Lindelof 3,Onana 24,Buendia 10,Abraham 18
+85|Kelleher 1;Kayode 2,Sorensen 20,Collins 22,R. Henry 3;Jensen 19,Yarmolyuk 18,Janelt 27;Schade 7,I. Thiago 9,Damsgaard 24;Strakosha 21,Ajer 4,C. Wilson 14,J. Anthony 11,Diouf 12
+86|Verbruggen 1;Lamptey 2,Dunk 5,Svoboda 4,Kadioglu 24;Gross 13,Wieffer 27,Ayari 26;Mitoma 22,Kostoulas 9,Minteh 28;Steele 23,Struijk 15,Hinshelwood 41,Costinha 11,Rutter 14
+87|E. Martinez 1;Palestra 2,Colwill 6,Lacroix 5,Hato 21;Caicedo 25,Lavia 45,Palmer 10;Estevao 41,Joao Pedro 20,Rogers 11;P. Neto 7,Welbeck 18,W. Fofana 29,Gusto 27,J. Henderson 19
+88|Rushworth 1;Van Ewijk 22,Pinnock 5,B. Thomas 14,Binks 3;Eccles 28,Sheaf 8,Hamer 38;Tchaouna 7,Awoniyi 9,H. Wright 11;Bentley 12,Onyeka 15,Yirenkyi 34,Cherif 19,Amenda 6
+89|D. Henderson 1;Tomiyasu 2,Richards 26,Disasi 4,Mitchell 3;Wharton 20,Hughes 8,Lerma 17;Sarr 11,Mateta 14,Pino 21;Benitez 44,Mingueza 24,Guessand 29,McNeil 18,Ahanor 33
+90|Pickford 1;O'Brien 15,Tarkowski 2,Keane 5,Mykolenko 19;Garner 37,Dewsbury-Hall 22,Rohl 8;Grealish 18,T. Barry 9,B. Johnson 20;Travers 12,Branthwaite 32,Hackney 14,Norgaard 4,T. George 29
+91|Leno 1;Tete 14,Andersen 5,Bassey 3,Robinson 33;Berge 16,Reed 8,Iwobi 17;Smith Rowe 32,Muniz 9,Kevin 22;Benda 23,Sessegnon 30,G. Garcia 11,S. Charles 28,Larsson 6
+92|Butland 1;Norton-Cuffy 2,Greaves 5,Herrington 4,Targett 18;Morita 6,Iroegbunam 8,Gourna-Douath 14;Cho 11,Gelhardt 10,Ansah 7;Tzolakis 13,N. Mendy 17,Coyle 19,Zambrano 20,Stroud 22
+93|Scherpen 1;Emersonn 2,Kipre 6,Diop 5,L. Davis 3;Florentino 8,Palacios 4,Lukic 21;Fatawu 20,Akpom 9,Maeda 17;Walton 13,Enciso 11,Flemming 10,Clarke 15,Burns 7
+94|Trafford 1;Bogle 2,Bijol 15,Muharemovic 5,J. Justin 3;Tanaka 22,Stach 18,Aaronson 11;H. Wilson 7,Calvert-Lewin 9,Gudmundsson 10;Zetterer 21,Elvedi 4,Ampadu 25,Okafor 19,Longstaff 8
+95|Alisson 1;Frimpong 30,Van Dijk 4,Jacquet,Kerkez 6;Mac Allister 10,Szoboszlai 8,Gravenberch 38;Barcola 29,Isak 9,Wirtz 7;Mamardashvili 25,J. Gomez 2,Ekitike 22,Gakpo 18,V. Munoz 23
+96|Donnarumma 25;Nunes 27,Dias 3,Guehi 15,Gvardiol 24;Enzo Fernandez 8,Anderson 17,Foden 47;Cherki 10,Haaland 9,Semenyo 42;Rulli 1,Bouaddi 19,Doku 11,Ndiaye 18,Ait-Nouri 21
+97|Lammens 31;Dalot 2,Yoro 15,L. Martinez 6,Shaw 23;B. Fernandes 8,Mainoo 37,Baleba 26;Mbeumo 19,Sesko 30,Cunha 10;Darlow 22,Amad 16,Tielemans 14,Andrey Santos 18,De Ligt 4
+98|Pope 1;Livramento 21,Schar 5,Thiaw 12,L. Hall 20;Joelinton 7,Ramsey 41,N. Gonzalez 14;Barnes 22,Wissa 9,Elanga 11;Hornicek 23,Burn 4,Willock 28,Toure 17,Jaouen 6
+99|Sels 26;Aina 34,Murillo 5,Milenkovic 31,Neco Williams 3;Sangare 6,Yates 22,Gibbs-White 10;Hudson-Odoi 14,Delap 19,C. Wood 11;Carlos Miguel 13,O. Diomande 4,Schlager 7,Igor Jesus 9,D. Munoz 43
+100|Roefs 1;Mukiele 20,Alderete 15,Ballard 5,Hume 32;Sadiki 17,Xhaka 34,Le Fee 28;Adingra 24,Brobbey 9,Isidor 18;Meunier 12,Danso 6,Rigg 8,M. Fofana 7,Ba 10
+101|Kinsky 31;Porro 23,Van de Ven 37,Van Hecke 4,Udogie 13;Tonali 8,Palhinha 6,X. Simons 7;Kudus 20,Solanke 19,Marmoush 10;Dubravka 1,Senesi 25,Robertson 12,Savio 15,Bentancur 30
+314|Unai Simon 1;De Marcos 18,Vivian 3,Laporte 4,Yuri 17;Jauregizar 6,Sancet 8,Prados 24;Berenguer 7,I. Williams 9,Nico Williams 10;Padilla 13,Paredes 5,Ruiz de Galarreta 16,Guruzeta 12,Djalo 2
+315|Oblak 13;Llorente 14,Romero 21,Le Normand 24,Grimaldo 22;Hjulmand 23,Koke 6,Lee Kang-in 7;J. Alvarez 19,Sorloth 9,Lookman 17;Musso 1,Barrios 8,Pubill 18,J. David 15,Giuliano 20
+316|Sergio Herrera 1;Bretones 12,Catena 24,Boyomo 22,Herrando 5;Moncayola 7,Torro 6,A. Oroz 10;Moi Gomez 16,Budimir 17,R. Garcia 14;A. Fernandez 13,Barja 18,Cruz 8,Areso 2,Rosier 4
+317|Radu 13;Javi Rodriguez 4,Starfelt 2,Domínguez 24,Marcos Alonso 20;Beltran 8,Moriba 6,Febas 14;Aspas 10,Borja Iglesias 9,Swedberg 15;I. Villar 1,Galan 17,Bajcetic 21,Jutgla 7,Bayindir 25
+318|Roman 1;Navarro 2,Gimenez 3,Ede 4,Barcia 19;Casado 6,Amatucci 8,Soriano 10;Yeremay 7,Aubameyang 9,Bouldini 11;Helton 13,Jensen 21,Gijselhart 14,Escudero 12,Villares 17
+319|Sivera 1;Tenaglia 14,Valentini 2,Koski 16,Manu Sanchez 5;Guevara 8,Aleña 20,Mikel Rodriguez 18;Carlos Vicente 21,Kike Garcia 9,Toni Martinez 11;Owono 13,Miguel Rodriguez 22,Boye 19,Jordan 6,Protesoni 4
+320|Dituro 1;Fort 2,Bigas 6,Chust 5,Pedrosa 3;G. Villar 14,Aguado 8,Mendoza 22;Fer Nino 9,Alemao 7,Rafa Mir 10;Badia 13,Neto 18,Nieto 17,Buananotte 20,Petrot 24
+321|Joan Garcia 13;Kounde 23,Cubarsi 2,E. Garcia 24,Balde 3;Rodri 16,Pedri 8,De Jong 21;Yamal 10,G. Jesus 9,Raphinha 11;Szczesny 25,Cancelo 14,Gordon 7,Dani Olmo 20,Fermin 28
+322|David Soria 13;Iglesias 22,Djene 2,Abqar 6,Nyom 3;Berrocal 5,Arambarri 8,Terrats 7;Davinchi 11,Mayoral 19,Uche 17;Letacek 1,Duarte 4,Liso 21,Mario Martin 14,Boselli 9
+323|Cunat 13;Toljan 24,Matturro 4,Mandi 3,Manu Sanchez 12;Bardeli 6,Sotelo 8,Requena 20;Etta Eyong 9,I. Romero 17,Brugue 11;Postigo 1,Losada 5,Olasagasti 10,Elgezabal 15,Carlos Alvarez 18
+324|Herrero 1;J. Salinas 2,Calero 3,Juanpe 5,Juan Cruz 8;Ramon 6,Dani Lorenzo 14,Larrubia 10;Chupete 11,Roberto 9,Dubasin 7;Rafa Rodriguez 13,Juande 4,Genaro 12,Puga 17,Izquierdo 20
+325|Dmitrovic 13;El Hilali 22,Cabrera 6,Kumbulla 5,Cardona 3;Expositito 23,Pol Lozano 4,Moscardo 18;Roca 9,Puado 7,Pere Milla 11;Marko 1,Gragera 8,Lazaro 19,Hartman 15,Dolan 17
+326|Parera 1;Javi Castro 2,Mario Garcia 3,Clemente 5,Pol Moreno 12;Aldasoro 8,Sangalli 6,Yeray 21;Andres Martin 10,Villalibre 9,Facundo 7;Ezkieta 13,Arana 4,Rubén 11,Jaime 20,Maroto 14
+327|Batalla 13;Balliu 20,Lejeune 24,Ratiu 4,Chavarria 3;Gumbau 6,Pathe Ciss 21,Unai Lopez 7;Isi 9,Alvaro Garcia 18,Camello 10;Cardenas 1,Mumin 2,De Frutos 19,O. Valentin 23,Palazon 8
+328|Alvaro Valles 1;Bellerin 2,Natan 4,Bartra 5,Fran Garcia 3;Fornals 8,Cardoso 6,Ceballos 19;Antony 7,Abde 10,Hernandez 16;Conde 13,Lo Celso 20,Amrabat 14,Chimy Avila 9,Ruibal 24
+329|Courtois 1;Dumfries 2,Konate 24,Rudiger 22,Cucurella 3;Valverde 8,Tchouameni 14,Jude Bellingham 5;Diomande 11,Mbappe 10,Vinicius 7;Lunin 13,Alexander-Arnold 12,Bernardo Silva 20,Endrick 16,Carreras 18
+330|Remiro 1;Aramburu 2,Zubeldia 5,Caleta-Car 4,Aihen Munoz 3;Turrientes 8,Brais 23,Sucic 24;Kubo 14,Oskarsson 9,Barrenetxea 7;Marrero 13,Oyarzabal 10,Gorrotxategi 17,Odriozola 6,Pacheco 15
+331|Vlachodimos 1;Carmona 2,Marcao 23,Castrillon 3,Pedrosa 12;Agoume 6,Guridi 8,Gudelj 4;Vargas 7,Isaac Romero 18,Ejuke 21;Fran Gonzalez 13,Juan Iglesias 15,Sangante 5,Kike Salas 11,Alexis Sanchez 10
+332|Dimitrievski 1;Foulquier 2,Tarrega 5,Copete 24,Gayà 14;Javi Guerra 8,Pepelu 18,Rioja 12;Lino 21,Hugo Duro 9,Diego Lopez 16;Agirrezabala 25,Cömert 4,Ugrinic 7,Danjuma 11,Largie 20
+333|Gulacsi 13;Foyth 8,Pau Torres 4,Marcos Senesi 5,Carlos Romero 3;Parejo 10,Gueye 6,Comesaña 17;Moleiro 20,Pepe 19,Yeremi Pino 21;Conde 1,Mouriño 15,Buchanan 12,Mikautadze 9,Ayoze 22

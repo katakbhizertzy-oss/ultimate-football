@@ -1,0 +1,8 @@
+# Diambil dari halaman UEFA.com 2026/27 (Galatasaray dengan nomor resmi; Fenerbahce & PSV nama saja)
+371|Cakir 1;Singo 90,Davinson Sanchez 6,Bardakci 42,Jakobs 4;Torreira 34,Gundogan 20,G. Sara 8;Sane 10,Osimhen 45,Leao 27;Akgun 11,B. Yilmaz 53,Lemina 99,Ugochukwu 18,Elmali 17
+370|Ederson;Semedo,Skriniar 37,Ake,A. Brown;Kante,Guendouzi,I. Yuksek 5;Asensio,Lukaku,Greenwood;Gunok,Muldur,Akturkoglu,Muriqi,Nene
+198|Olij 1;Dest,Obispo,Geertruida,Kostic;Til,Wanner,Mijnans;Bajraktarevic,Pepi,Man;Kovar 32,Flamingo,Perisic,Lammers,Sano
+193|Bossin 1;Nieuwkoop,St. Juste,Watanabe,Bos;Moder,Targhalline,Valente;Hadj Moussa,Ferri,Nelson;Kastenmeier,Smal,Steijn,Goncalo Borges,Zechiel
+139|Strakosha;Rota,Relvas,Vida,Lykogiannis;Marin,Arriaga,Majer;Jovic,Zubkov,Koita;Brignoli,Moukoudi,Mantalos,Gacinovic,Joao Mario
+147|Ortega;Maffeo,Pirola,Carmo,Rodinei;Hezze,D. Garcia,Chiquinho;Gelson Martins,El Kaabi,Masouras;Popovic,Retsos,Onyemaechi,Fortounis,Gustavo Sa
+289|Doohan;Ralston,Trusty,Carter-Vickers,Tierney;McGregor,Hatate,Baur;Hogh,Nygren,Balikwisha;Sinisalo,Scales,Murray,Kenny,McCowan

@@ -1,0 +1,60 @@
+/* v7 — glossy action buttons, animated joystick, contextual defend mode, charge + cooldown rings */
+#actions{width:214px;height:176px;--sz:66px}
+#actions button{--c1:#2a3ea8;--c2:#101a63;--glow:#4a66ff;width:var(--sz)!important;height:var(--sz)!important;border:2.5px solid #ffffff55!important;
+ background:radial-gradient(120% 90% at 50% 8%,#ffffff55 0,#ffffff00 46%),linear-gradient(165deg,var(--c1),var(--c2))!important;
+ box-shadow:0 0 0 1px #0007,0 6px 14px #000a,0 0 18px -4px var(--glow),inset 0 -6px 10px #0006,inset 0 2px 3px #fff6!important;
+ font-style:italic;letter-spacing:.03em;overflow:visible;transition:transform .12s cubic-bezier(.3,1.6,.5,1),filter .12s,box-shadow .2s;isolation:isolate}
+#actions button::before{content:'';position:absolute;inset:-7px;border-radius:50%;z-index:-1;pointer-events:none;opacity:0;
+ background:conic-gradient(var(--glow) calc(var(--ring,0)*360deg),#ffffff1a 0);
+ -webkit-mask:radial-gradient(circle,transparent 58%,#000 60%);mask:radial-gradient(circle,transparent 58%,#000 60%);transition:opacity .15s}
+#actions button.charging::before{opacity:1;--ring:var(--pw,0)}
+#actions button.active{transform:scale(.88)!important;filter:brightness(1.35) saturate(1.2)!important}
+#actions button .rip{position:absolute;inset:0;border-radius:50%;pointer-events:none;border:3px solid #fff;animation:rip .5s ease-out forwards}
+@keyframes rip{from{transform:scale(.8);opacity:.9}to{transform:scale(1.7);opacity:0}}
+#actions .action-icon{font-size:0;margin:0 0 2px;filter:drop-shadow(0 2px 2px #0008)}#actions .action-icon svg{width:23px;height:23px;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#actions button.active .action-icon{animation:icoPop .28s cubic-bezier(.3,1.8,.5,1)}
+@keyframes icoPop{50%{transform:scale(1.3) rotate(-8deg)}}
+.sprint{--c1:#f6c21f!important;--c2:#a86a00!important;--glow:#ffc400!important;color:#2b1a00!important}.sprint .action-icon svg{stroke:#2b1a00!important;fill:#2b1a0033!important}
+.switch{--c1:#2f48d4!important;--c2:#0f1a74!important;--glow:#5876ff!important}
+.pass{--c1:#1fbf7a!important;--c2:#0a6a45!important;--glow:#2bff9c!important}
+.shoot{--c1:#f0504a!important;--c2:#a01c2e!important;--glow:#ff5a52!important}
+/* sprint: lightning flickers, button breathes while held */
+#matchUI.sprinting .sprint{animation:sprintPulse .45s ease-in-out infinite alternate}
+#matchUI.sprinting .sprint .action-icon{animation:bolt .2s steps(2) infinite}
+@keyframes sprintPulse{to{box-shadow:0 6px 14px #000a,0 0 30px 2px #ffc400,inset 0 -6px 10px #0006,inset 0 2px 3px #fff6}}
+@keyframes bolt{50%{transform:translateY(-1px) skewX(-8deg);opacity:.8}}
+/* defend mode: green = tackle (REBUT), red = slide, icon leans and glides */
+#matchUI.defending .shoot .action-icon svg{animation:slideIco 1.4s ease-in-out infinite}
+@keyframes slideIco{0%,100%{transform:translateX(-2px) rotate(-14deg)}50%{transform:translateX(3px) rotate(-14deg)}}
+#matchUI.defending .shoot{--glow:#ff9a3c;--c1:#ff7a2e!important;--c2:#a82a12!important}
+#matchUI.defending .pass .action-icon svg{animation:poke 1.1s ease-in-out infinite}
+@keyframes poke{0%,60%,100%{transform:translateX(0)}75%{transform:translateX(4px)}}
+/* cooldown overlay (slide recovering) */
+#actions button::after{content:'';position:absolute;inset:0;border-radius:50%;pointer-events:none;background:conic-gradient(#000a calc(var(--cd,0)*360deg),#0000 0);opacity:.9}
+#matchUI .shoot{transition:opacity .2s}
+/* stamina low warning */
+#matchUI.lowstam .sprint{animation:lowst .6s steps(2) infinite}@keyframes lowst{50%{filter:grayscale(.8) brightness(.8)}}
+/* joystick: glowing base, rotating dashed ring, direction wedge, stick tilts toward the thumb */
+.joystick{width:118px!important;height:118px!important;border:2px solid #d8ffe655!important;
+ background:radial-gradient(circle,#0e3a2688 0,#0a1f1699 70%),radial-gradient(circle at 50% 0,#ffffff22,#0000 55%)!important;
+ box-shadow:0 0 22px #7dff9b33,inset 0 0 20px #7dff9b22!important;--ang:0deg;--mag:0}
+.joystick::after{content:'';position:absolute;inset:7px;border-radius:50%;border:2px dashed #ffffff3a;animation:spin 14s linear infinite}
+.joystick.on::after{border-color:#c9ff7a88;animation-duration:3.5s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.joystick:before{content:'';position:absolute;inset:-6px;border-radius:50%;pointer-events:none;opacity:calc(var(--mag)*1.2);
+ background:conic-gradient(from calc(var(--ang) - 32deg),#d8ff4a00 0,#d8ff4acc 32deg,#d8ff4a00 64deg,#0000 64deg);
+ -webkit-mask:radial-gradient(circle,transparent 62%,#000 64%);mask:radial-gradient(circle,transparent 62%,#000 64%);transition:opacity .1s}
+#stick{width:48px!important;height:48px!important;left:calc(50% - 24px)!important;top:calc(50% - 24px)!important;
+ background:radial-gradient(circle at 35% 28%,#fff,#bfe9cf 45%,#5fa27a)!important;box-shadow:0 4px 12px #000a,0 0 14px #b6ff8a66,inset 0 -4px 6px #0003!important;transition:transform .06s linear}
+.joystick:not(.on) #stick{animation:idleBreath 2.4s ease-in-out infinite}@keyframes idleBreath{50%{filter:brightness(1.15);box-shadow:0 4px 12px #000a,0 0 22px #b6ff8a99}}
+/* selected player card + stamina bar */
+.stamina{height:6px!important;width:96px!important;border-radius:3px;overflow:hidden}.stamina i{background:linear-gradient(90deg,#27d6ff,#d8ff4a)!important;transition:width .2s}
+#matchUI.lowstam .stamina i{background:linear-gradient(90deg,#ff4a3a,#ff9a3a)!important;animation:lowst2 .5s steps(2) infinite}@keyframes lowst2{50%{opacity:.5}}
+.pnum{animation:numIn .35s cubic-bezier(.3,1.7,.5,1)}@keyframes numIn{from{transform:scale(.3) rotate(-30deg)}}
+/* shot/pass power */
+.power{height:7px!important;border-radius:4px;overflow:hidden;background:#0009!important;width:130px!important}.power i{background:linear-gradient(90deg,#27d6ff,#d8ff4a,#ff5a3a)!important}
+/* score bar entrance (once) */
+.sb{animation:sbIn .6s cubic-bezier(.2,1.2,.4,1) both}@keyframes sbIn{from{transform:translateY(-120%)}}
+#actions{animation:actIn .5s .15s cubic-bezier(.2,1.2,.4,1) both}@keyframes actIn{from{transform:translateX(40px);opacity:0}}
+@media(max-height:500px){#actions{transform:scale(.82);transform-origin:bottom right}.joystick{width:100px!important;height:100px!important}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important}}

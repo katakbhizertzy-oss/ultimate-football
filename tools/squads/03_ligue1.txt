@@ -1,0 +1,18 @@
+102|Leon 16;Gaudin 12,Mensah 4,Jubal 5,Pellenard 3;Hein 23,Danois 24,Owusu 8;Faivre 10,Sinayoko 22,Akpa Akpro 11;De Percin 1,Joly 2,Archer 7,Tuanzebe 6,Perrin 9
+103|Majecki 1;Vanderson 2,Salisu 22,Mawissa 13,Henrique 12;Zakaria 6,Camara 21,Bamba 24;Ben Seghir 7,Balogun 9,Biereth 14;Kohn 16,Teze 17,Magassa 27,Coulibaly 15,Pogba 29
+104|Lopes 1;Capelle 15,Lefort 5,Dieng 6,Hanin 3;Mahmoud 8,Belkhdim 10,Bermont 11;Ruiz 7,Laborde 9,Sbai 21;Petkovic 30,Berthomier 4,Traore 22,Ekomie 19,Mouhamadou 13
+105|Gallon 1;Bouchenna 4,Salmier 3,Rebelo 2,Dembele 5;Ilunga 6,Karim 10,Zorgane 15;Phelipe 9,Dos Santos 7,Boulhendi 11;Mandanda 16,Poulolo 22,Nadir 8,Kone 20,Fofana 18
+106|Mannone 1;Le Goff 2,Pagis 13,Meite 4,Kouassi 3;Abergel 8,Tosin 6,Dieng 10;Adjei 17,Cabella 7,Ayew 12;Bellalouna 30,Nagera 15,Beaudry 20,Mohamed 21,Mendy 9
+107|Restes 1;Nicolaisen 4,Cresswell 5,Methalie 13,Rouault 3;Spierings 8,Sylla 6,Donnum 7;Magri 9,Aboukhlal 11,Gelabert 10;Dupe 16,Kamanzi 14,Gboho 17,Kourouma 20,Costa 99
+108|Ozer 1;T. Santos 2,Alexsandro 4,Nianzou 5,Perraud 3;Andre 21,A. Gomes 8,Haraldsson 11;F. Correia 20,Giroud 9,Bakwa 17;Verdonk 22,Ngoy 18,Igamane 29,Ismaily 31,Gudmundsson 7
+109|Zeis 1;Bonnet 3,Youte 2,Opoku 30,Kechta 6;Casimir 7,Kitano 14,Lloyd 13;Hamed Traore 10,Pic 22,Soumare 12;Diaw 20,Rosario 11,Nego 28,Coulibaly 5,Cuvelier 16
+110|Mpoko 1;Garcia 22,Poirier 5,Hoarau 28,Sousa 3;Roux 6,Diouf 8,Perrin 7;Koffi 9,Bokele 19,Martins 11;Lopes 16,Raiss 15,Ayyoub 18,Kone 4,Valentin 10
+111|Bulka 1;Clauss 92,Dante 4,Mendy 27,Abdi 6;Sanson 8,Louchet 14,Kouame 17;S. Diop 10,Moffi 9,Moukoko 18;Rosario 5,Boudaoui 20,Wahi 11,Diouf 16,Mati 15
+112|Descamps 16;Mata 22,Niakhate 12,Bistrup 5,Tagliafico 3;Tolisso 8,Tessmann 10,Nartey 17;Duranville 7,Lacazette 9,Ouedraogo 11;Sulc 15,Boudache 14,Kamara 21,Abner 18,Nuamah 20
+113|De Lange 40;Pavard 28,Balerdi 5,Mbemba 99,Emerson 33;Hojbjerg 23,Kondogbia 19,Nnadi 18;Greenwood 10,Gouiri 9,Paixao 14;Rowe 21,Garcia 3,Gigot 4,Weah 22,Egan-Riley 24
+114|Chaigneau 16;Hamel 2,Coppola 4,Mathieu 5,Kolodziejczak 3;Lapouge 6,Fakhouri 11,Koffi 20;Gbelle 7,Simon 9,Lenoir 8;Lopes 1,Diop 18,Ngamba 12,Mendy 10,Ntamack 21
+115|Chevalier 30;Hakimi 2,Marquinhos 5,Pacho 51,Nuno Mendes 25;Vitinha 17,Fabian Ruiz 8,Joao Neves 87;Dembele 10,Kvaratskhelia 7,Doue 14;Safonov 39,Zaire-Emery 33,Akliouche 20,Ferran Torres 9,Mayulu 24
+116|Risser 1;Aguilar 2,Gradit 24,M. Sarr 4,Machado 19;Thomasson 28,A. Diouf 8,Abdul Samed 6;Saint-Maximin 10,Sotoca 7,Said 11;Leca 16,Haidara 20,Satriano 22,Edouard 9,Frankowski 15
+117|Penders 1;Doue 3,Ouattara 4,Delaine 5,Doukoure 23;Santos 6,Diarra 8,Barco 32;Emegha 10,Moreira 7,Enciso 11;Bellaarouch 30,Chilwell 21,Panichelli 9,Essugo 17,Datro Fofana 20
+118|Coudert 16;Lala 12,Chardonnet 5,Coulibaly 3,Brassier 4;Magnetti 6,Camara 20,Le Cardinal 8;Del Castillo 11,Ajorque 9,Mounie 10;Bizot 1,Mahamadou 17,Locko 14,Doumbia 27,Lees-Melou 23
+119|Samba 30;Jacquet 5,Seko 14,Wooh 6,Truffert 3;Matusiwa 22,Hateboer 2,Gomes 8;Lepaul 9,Embolo 36,Kalimuendo 11;Mandanda 1,Meling 20,Nzingoula 17,Gouiri 23,Zabiri 28

@@ -1,0 +1,202 @@
+{
+ "England - Premier League": {
+  "code": "EPL",
+  "c1": "#6b1fd1",
+  "c2": "#ff3cac",
+  "motif": 0,
+  "avg": 79.5,
+  "order": 0
+ },
+ "Germany - Bundesliga": {
+  "code": "BUN",
+  "c1": "#d9a400",
+  "c2": "#7a1f1f",
+  "motif": 1,
+  "avg": 76.4,
+  "order": 1
+ },
+ "Italy - Serie A": {
+  "code": "SA",
+  "c1": "#d1202f",
+  "c2": "#1a1a1a",
+  "motif": 2,
+  "avg": 76.3,
+  "order": 2
+ },
+ "Spain - LaLiga": {
+  "code": "LL",
+  "c1": "#0a56d1",
+  "c2": "#e8f0ff",
+  "motif": 3,
+  "avg": 76.2,
+  "order": 3
+ },
+ "France - Ligue 1": {
+  "code": "L1",
+  "c1": "#0f9d58",
+  "c2": "#06371f",
+  "motif": 4,
+  "avg": 73.1,
+  "order": 4
+ },
+ "Portugal - Liga Portugal": {
+  "code": "POR",
+  "c1": "#e8590c",
+  "c2": "#1b1b3a",
+  "motif": 0,
+  "avg": 70.4,
+  "order": 5
+ },
+ "Netherlands - Eredivisie": {
+  "code": "ERE",
+  "c1": "#00a3c4",
+  "c2": "#07233a",
+  "motif": 1,
+  "avg": 69.5,
+  "order": 6
+ },
+ "Belgium - Jupiler Pro League": {
+  "code": "BEL",
+  "c1": "#c2185b",
+  "c2": "#2a0a1e",
+  "motif": 2,
+  "avg": 68.2,
+  "order": 7
+ },
+ "Türkiye - Süper Lig": {
+  "code": "TUR",
+  "c1": "#5c6bc0",
+  "c2": "#101340",
+  "motif": 3,
+  "avg": 66.3,
+  "order": 8
+ },
+ "Greece - Super League 1": {
+  "code": "GRE",
+  "c1": "#2e7d32",
+  "c2": "#e6ffe0",
+  "motif": 4,
+  "avg": 66.1,
+  "order": 9
+ },
+ "Russia - Premier Liga": {
+  "code": "RUS",
+  "c1": "#ff9800",
+  "c2": "#3a1d00",
+  "motif": 0,
+  "avg": 65.5,
+  "order": 10
+ },
+ "Austria - Bundesliga": {
+  "code": "AUT",
+  "c1": "#455a64",
+  "c2": "#cfe8ff",
+  "motif": 1,
+  "avg": 65.4,
+  "order": 11
+ },
+ "Scotland - Scottish Premiership": {
+  "code": "SCO",
+  "c1": "#6b1fd1",
+  "c2": "#ff3cac",
+  "motif": 2,
+  "avg": 63.9,
+  "order": 12
+ },
+ "Denmark - Superliga": {
+  "code": "DEN",
+  "c1": "#d9a400",
+  "c2": "#7a1f1f",
+  "motif": 3,
+  "avg": 63.8,
+  "order": 13
+ },
+ "Czech Republic - Chance Liga": {
+  "code": "CZE",
+  "c1": "#d1202f",
+  "c2": "#1a1a1a",
+  "motif": 4,
+  "avg": 63.6,
+  "order": 14
+ },
+ "Poland - PKO BP Ekstraklasa": {
+  "code": "POL",
+  "c1": "#0a56d1",
+  "c2": "#e8f0ff",
+  "motif": 0,
+  "avg": 63.4,
+  "order": 15
+ },
+ "Croatia - SuperSport HNL": {
+  "code": "CRO",
+  "c1": "#0f9d58",
+  "c2": "#06371f",
+  "motif": 1,
+  "avg": 62.3,
+  "order": 16
+ },
+ "Norway - Eliteserien": {
+  "code": "NOR",
+  "c1": "#e8590c",
+  "c2": "#1b1b3a",
+  "motif": 2,
+  "avg": 62.2,
+  "order": 17
+ },
+ "Switzerland - Super League": {
+  "code": "SUI",
+  "c1": "#00a3c4",
+  "c2": "#07233a",
+  "motif": 3,
+  "avg": 61.8,
+  "order": 18
+ },
+ "Ukraine - Premier Liga": {
+  "code": "UKR",
+  "c1": "#c2185b",
+  "c2": "#2a0a1e",
+  "motif": 4,
+  "avg": 61.3,
+  "order": 19
+ },
+ "Serbia - Super liga Srbije": {
+  "code": "SRB",
+  "c1": "#5c6bc0",
+  "c2": "#101340",
+  "motif": 0,
+  "avg": 60.6,
+  "order": 20
+ },
+ "Sweden - Allsvenskan": {
+  "code": "SWE",
+  "c1": "#2e7d32",
+  "c2": "#e6ffe0",
+  "motif": 1,
+  "avg": 60.0,
+  "order": 21
+ },
+ "Israel - Ligat ha'Al": {
+  "code": "ISR",
+  "c1": "#ff9800",
+  "c2": "#3a1d00",
+  "motif": 2,
+  "avg": 59.9,
+  "order": 22
+ },
+ "Bulgaria - efbet Liga": {
+  "code": "BUL",
+  "c1": "#455a64",
+  "c2": "#cfe8ff",
+  "motif": 3,
+  "avg": 59.6,
+  "order": 23
+ },
+ "Romania - SuperLiga": {
+  "code": "ROM",
+  "c1": "#6b1fd1",
+  "c2": "#ff3cac",
+  "motif": 4,
+  "avg": 59.6,
+  "order": 24
+ }
+}

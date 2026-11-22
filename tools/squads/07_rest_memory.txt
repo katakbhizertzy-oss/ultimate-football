@@ -1,0 +1,49 @@
+# Dari ingatan (musim 24/25-25/26). Tanpa angka = nomor otomatis; ~ = slot dibiarkan placeholder.
+0|Pentz;~,Dragovic,Muhl,~;Braunoder,Fischer,Fitz;Raguz,Ranftl,~;~,~,~,~,~
+3|Hedl;Auer,Wiesinger,~,~;Kerschbaum,Seidl,Schaub;Burgstaller,~,~;~,~,~,~,~
+4|Schlager;Ulmer,Kjaergaard,~,~;Gloukh,~,~;K. Konate,Baidoo,~;~,~,~,~,~
+7|~;~,~,~,~;Gorenc Stankovic,Kiteishvili,Chukwuani;Boving,Jatta,~;~,~,~,~,~
+13|Mignolet 22;~,Mechele 44,Ordonez 4,~;Vanaken 20,Vetlesen 10,~;Forbs 9,Jutgla 7,~;~,~,~,~,~
+14|Roef;~,~,~,~;Hong,~,~;Dean,~,~;~,~,~,~,~
+15|~;~,~,~,~;Heynen,~,~;Arokodare,Sor,~;~,~,~,~,~
+22|Coosemans;~,~,~,~;~,~,~;Dolberg,Angulo,~;~,~,~,~,~
+40|Bonmann;Verdon,~,~,~;Cauly,~,~;Rwan Cruz,Nachmias,~;~,~,~,~,~
+44|~;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+46|Letica;Melnjak,~,~,~;~,~,~;Livaja,Pukstas,~;~,~,~,~,~
+55|Vindahl;Panak,Cobbaut,~,~;~,~,~;Haraslin,Kuchta,Eneme;~,~,~,~,~
+69|Stanek;Zima,Ogbu,~,~;Holes,Dorley,Provod;Schranz,Chytil,~;~,~,~,~,~
+73|~;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+72|Pentz;Vallys,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+74|E. Olsson;Bech Sorensen,~,~,~;~,~,~;Djuu,Simsir,Osorio;~,~,~,~,~
+191|Unnerstall;Hilgers,Bruns,~,~;Vlap,~,~;Rots,Taha,~;~,~,~,~,~
+192|Barkas;van der Hoorn,Viergever,Horemans,~;~,van de Streek,~;Jensen,Cathline,~;~,~,~,~,~
+195|De Busser;~,Kjolo,~,~;~,~,~;~,Edvardsen,Breum;~,~,~,~,~
+202|Okoye;~,~,~,~;~,~,~;Lauritsen,van Bergen,~;~,~,~,~,~
+205|Haikin;Gundersen,Bjortuft,~,~;Berg,Saltnes,Fet;Hauge,~,Blomberg;~,~,~,~,~
+212|~;Eikrem,~,~,~;~,~,~;Gulbrandsen,~,~;~,~,~,~,~
+214|Dyngeland;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+213|Tangvik;~,~,~,~;Ceide,~,~;~,~,~;~,~,~,~,~
+223|Abramowicz;~,~,~,~;~,~,~;Imaz,Pululu,~;~,~,~,~,~
+225|Mrozek;Murawski,~,~,~;A. Sousa,~,~;Ishak,~,~;J. Pereira,~,~,~,~
+226|Tobiasz;Augustyniak,Vinagre,~,~;Elitim,~,~;Wszolek,Nsame,Gual;~,~,~,~,~
+229|Cojocaru;~,~,~,~;~,~,~;Koulouris,~,~;~,~,~,~,~
+231|Trelowski;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+255|Charles;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+246|Zlobin;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+264|Tarnovanu;~,~,~,~;Lixandru,~,Tanase;Birligea,~,~;~,~,~,~,~
+275|Akinfeev 35;~,~,~,~;Kislyak,Bistrovic,~;~,~,~;Moises,~,~,~,~
+278|~;~,~,~,~;Spertsyan,~,~;Cordoba,~,~;~,~,~,~,~
+283|Mitryushkin;~,~,~,~;~,~,~;Batrakov,~,~;~,~,~,~,~
+286|Maksimenko;~,~,~,~;~,~,~;Ugalde,~,~;~,~,~,~,~
+287|Kerzhakov;Douglas Santos,~,~,~;Wendel,Alip,Mostovoy;Glushenkov,Cassierra,Luiz Henrique;~,~,~,~,~
+305|~;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+313|Glazer;~,~,~,~;Ivanic,Silas,~;Katai,Ndiaye,Milson;~,~,~,~,~
+335|~;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+340|Hahn;Madjed,~,~,~;Besara,~,~;~,~,~;~,~,~,~,~
+334|Nordfeldt;Papagiannopoulos,~,~,~;Hussein,~,~;~,~,~;~,~,~,~,~
+350|Keller;Benito,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+351|Hitz;~,~,~,~;Leroy,Shaqiri,~;K. Carlos,Otele,~;~,~,~,~,~
+353|Saipi;~,~,~,~;Bottani,Steffen,~;~,~,~;~,~,~,~,~
+359|Brecher;~,~,~,~;~,~,~;~,~,~;~,~,~,~,~
+382|Neshcheret;~,Popov,~,~;Brazhko,Mykhaylenko,Pikhalyonok;Yarmolenko,Vanat,~;~,~,~,~,~
+394|Riznyk;Bondar,Matviyenko,~,~;Stepanenko,Pedrinho,Marlon Gomes;~,Kevin,Eguinaldo;~,~,~,~,~

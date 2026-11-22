@@ -1,0 +1,3 @@
+export function newBall(){return {x:600,y:380,z:0,vx:0,vy:0,vz:0,spin:0,roll:0,heading:0,curve:0,owner:null,lastSide:0,lastPlayer:null,freeTime:0,trail:[]}}
+// curve: sideways spin (rad/s) that bends the flight path of shots, crosses and long passes.
+export function kick(ball,player,tx,ty,power,lift=0,accuracy=1,curve=0){const dx=tx-ball.x,dy=ty-ball.y,a=Math.atan2(dy,dx)+(Math.random()-.5)*(1-accuracy)*.6;ball.owner=null;ball.vx=Math.cos(a)*power;ball.vy=Math.sin(a)*power;ball.vz=lift;ball.z=Math.max(ball.z,1);ball.lastSide=player.side;ball.lastPlayer=player;ball.curve=power>300?curve:0;ball.freeTime=.22;player.cool=.32;player.anim=.34;player.action=lift?'lob':'kick';player.dir=a}
