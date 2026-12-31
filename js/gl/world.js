@@ -131,6 +131,56 @@ export function buildWorld(eng) {
   g = new Geo(); { const s = 2.6, h = 5, c = [.72, 1, .23]; const t = [[0, 0, 0], [s, h, 0], [0, h, s], [-s, h, 0], [0, h, -s]];
     const f = (a, b, d) => { const n = [0, .6, 0]; const i0 = g.vert(...t[a], ...n, 0, 0, ...c), i1 = g.vert(...t[b], ...n, 0, 0, ...c), i2 = g.vert(...t[d], ...n, 0, 0, ...c); g.tri(i0, i1, i2); };
     f(0, 1, 2); f(0, 2, 3); f(0, 3, 4); f(0, 4, 1); f(1, 4, 3); f(1, 3, 2); } W.arrow = eng.mesh(g);
+
+  // Architectural stadium rebuild: upper bowl, roof canopy, exposed trusses and lighting rigs.
+  // The pitch and all club/kit textures remain untouched.
+  g = new Geo();
+  const concrete=[.34,.38,.40], dark=[.075,.095,.115], metal=[.48,.55,.60], roof=[.70,.76,.79];
+  // Upper seating bowl: four continuous elevated banks around the pitch.
+  const tier=(a,b,c,d,rep,col)=>g.flatQuad(a,b,c,d,[0,0],rep,col,[0,.65,.76]);
+  tier([-90,112,36],[1290,112,36],[1290,190,-165],[-90,190,-165],[34,8],[.78,.82,.84]);
+  tier([-90,112,824],[1290,112,824],[1290,168,1010],[-90,168,1010],[34,7],[.72,.77,.80]);
+  tier([-75,110,40],[-75,110,820],[-260,182,820],[-260,182,40],[20,8],[.76,.80,.82]);
+  tier([1275,110,820],[1275,110,40],[1460,182,40],[1460,182,820],[20,8],[.76,.80,.82]);
+  // Repeated structural ribs and cross braces, not a flat billboard roof.
+  for(let x=-70;x<=1270;x+=110){
+    box(g,x,176,-185,x+8,188,-150,metal);
+    box(g,x,176,995,x+8,188,1030,metal);
+    box(g,x,112,40,x+5,186,40+5,dark);
+    box(g,x,112,820,x+5,170,825,dark);
+    // roof cantilevers toward the pitch
+    box(g,x,182,-165,x+7,194,70,roof);
+    box(g,x,160,824,x+7,178,1035,roof);
+  }
+  for(let z=80;z<=780;z+=100){
+    box(g,-260,176,z,-220,188,z+7,metal);
+    box(g,1420,176,z,1460,188,z+7,metal);
+    box(g,-255,180,z,-45,192,z+5,roof);
+    box(g,1245,180,z,1455,192,z+5,roof);
+  }
+  // Inner fascia ribbons and LED score/advertising band around all four sides.
+  const fascia=[.035,.075,.105];
+  box(g,-75,105,44,1275,116,55,fascia);
+  box(g,-75,105,805,1275,116,816,fascia);
+  box(g,34,105,55,45,116,805,fascia);
+  box(g,1155,105,55,1166,116,805,fascia);
+  // Light gantries with multiple luminous panels on the roof edge.
+  const lamp=[.98,.96,.82];
+  for(const x of [-115,1310]) for(const z of [-115,930]){
+    box(g,x-5,185,z-5,x+5,310,z+5,metal);
+    box(g,x-48,305,z-9,x+48,318,z+9,dark);
+    for(let i=0;i<8;i++) box(g,x-42+i*12,309,z-7,x-34+i*12,315,z+7,lamp);
+  }
+  W.roof=eng.mesh(g);
+  // Pitch-side LED ribbon texture with high-contrast repeated panels.
+  const [led,lc]=cv(512,32); lc.fillStyle='#071521';lc.fillRect(0,0,512,32);
+  const words=['ULTIMATE FOOTBALL','PLAY WITH PASSION','THE BEAUTIFUL GAME','UF 3D'];
+  for(let i=0;i<16;i++){lc.fillStyle=i%2?'#b7ef4c':'#e8f4ff';lc.fillRect(i*32,2,30,28);lc.fillStyle='#071521';lc.font='bold 5px Arial';lc.textAlign='center';lc.fillText(words[i%4],i*32+15,18);}
+  T('led',led,{repeat:true});
+  g=new Geo();
+  const ledBoard=(x0,z0,x1,z1,n)=>g.flatQuad([x0,10,z0],[x1,10,z1],[x1,18,z1],[x0,18,z0],[0,0],[Math.hypot(x1-x0,z1-z0)/80,1],[1,1,1],n);
+  ledBoard(1110,88,90,88,[0,0,1]); ledBoard(90,672,1110,672,[0,0,-1]);
+  W.led=eng.mesh(g);
   return W;
 }
 function buildBall() {

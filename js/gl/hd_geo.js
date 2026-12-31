@@ -78,7 +78,7 @@ function emit(g, grid) {
 
 // ---- torso (shirt + shorts waist) --------------------------------------------------------------------------------
 const TORSO = makeCurve([[.825, .130, .095, .090, 2.0], [.832, .210, .130, .124, 2.2], [.85, .212, .132, .126, 2.2], [.865, .214, .132, .126, 2.3], [.90, .190, .118, .110, 2.4], [.96, .172, .110, .100, 2.5], [1.03, .158, .104, .092, 2.5],
-  [1.10, .150, .100, .088, 2.5], [1.20, .170, .108, .096, 2.5], [1.30, .192, .120, .104, 2.4], [1.38, .204, .126, .108, 2.3], [1.45, .204, .118, .104, 2.2], [1.49, .198, .106, .098, 2.1],
+  [1.10, .150, .100, .088, 2.5], [1.20, .170, .108, .096, 2.5], [1.30, .196, .122, .106, 2.4], [1.38, .214, .130, .112, 2.3], [1.45, .208, .120, .106, 2.2], [1.49, .198, .106, .098, 2.1],
   [1.52, .176, .094, .092, 2.0], [1.545, .122, .082, .082, 2.0], [1.562, .075, .067, .067, 2.0], [1.575, .059, .060, .060, 2.0]]);
 export const TORSO_Y0 = .825, TORSO_Y1 = 1.575;
 function torsoGrid(R, C) {
@@ -187,7 +187,7 @@ function armGrid(R, C, sx) {
 
 // ---- legs ---------------------------------------------------------------------------------------------------------------
 const LEG = makeCurve([[.055, .030, .030, .030, 2.1], [.075, .033, .034, .034, 2.1], [.110, .034, .036, .036, 2.1], [.170, .040, .041, .044, 2.1], [.250, .049, .050, .060, 2.1], [.320, .056, .056, .075, 2.1],
-  [.370, .058, .058, .072, 2.1], [.430, .059, .062, .066, 2.1], [.470, .062, .066, .066, 2.1], [.500, .067, .071, .068, 2.2], [.560, .077, .083, .077, 2.2], [.640, .090, .096, .088, 2.2],
+  [.370, .058, .058, .072, 2.1], [.430, .059, .062, .066, 2.1], [.470, .062, .066, .066, 2.1], [.500, .067, .071, .068, 2.2], [.560, .080, .085, .079, 2.2], [.640, .094, .099, .091, 2.2],
   [.656, .092, .098, .090, 2.2], [.670, .118, .122, .116, 3.0], [.720, .121, .124, .118, 3.0], [.800, .114, .118, .112, 3.0], [.860, .090, .098, .092, 2.6], [.900, .072, .082, .076, 2.3], [.935, .054, .062, .058, 2.2]]);
 export const LEG_Y0 = .055, LEG_Y1 = .935;
 function legGrid(R, C, sx) {
@@ -258,6 +258,55 @@ function hairGrid(st, R, C) {
 // detail: 1 (High) .. ~.5 (Low)
 const dd = (n, D, min) => Math.max(min, Math.round(n * D));
 const ev = n => n + (n & 1);
+
+// Fine player silhouette pass: individual fingers and moulded boot studs.
+// These are skinned to the existing forearm/foot bones and use the original skin/boot atlas.
+function detailTube(g, a, b, radius, bone, region, u0, u1, v0, v1, sides = 8) {
+  const dx=b[0]-a[0], dy=b[1]-a[1], dz=b[2]-a[2], ll=Math.hypot(dx,dy,dz)||1;
+  const ux=dx/ll, uy=dy/ll, uz=dz/ll;
+  let rx=uz, ry=0, rz=-ux, rl=Math.hypot(rx,rz)||1; rx/=rl; rz/=rl;
+  const sx=uy*rz, sy=uz*rx-ux*rz, sz=-uy*rx;
+  const rows=[];
+  for(let j=0;j<4;j++){
+    const t=j/3, rr=radius*(j===0?.72:j===3?.62:1), row=[];
+    for(let k=0;k<=sides;k++){
+      const q=k/sides*Math.PI*2, co=Math.cos(q), si=Math.sin(q);
+      const pos=[a[0]+dx*t+(rx*co+sx*si)*rr,a[1]+dy*t+(ry*co+sy*si)*rr,a[2]+dz*t+(rz*co+sz*si)*rr];
+      const uv=uvOf(region,u0+(u1-u0)*k/sides,v0+(v1-v0)*t);
+      row.push({p:pos,u:uv[0],v:uv[1],b:[bone,bone,1],ao:.92});
+    } rows.push(row);
+  } emit(g,rows);
+}
+function playerDetailGeo() {
+  const g=new Geo();
+  for(const sx of [1,-1]) {
+    const fb=sx>0?B.fArmL:B.fArmR, foot=sx>0?B.footL:B.footR;
+    // Four naturally splayed fingers and a thumb, extending from the palm.
+    const fingers=[
+      [[.205,.835,.008],[.205,.785,.015],.009],
+      [[.222,.838,.009],[.225,.780,.017],.009],
+      [[.239,.840,.007],[.243,.787,.013],.008],
+      [[.253,.842,.003],[.258,.796,.008],.007],
+      [[.195,.875,.014],[.174,.842,.030],.010]
+    ];
+    for(let i=0;i<fingers.length;i++){
+      const [aa,bb,r]=fingers[i], a=[sx*aa[0],aa[1],aa[2]], b=[sx*bb[0],bb[1],bb[2]];
+      detailTube(g,a,b,r,fb,'arm',.02+i*.045,.06+i*.045,.90,.995,7);
+    }
+    // Small outsole studs: three rows, attached to each boot bone.
+    for(const z of [-.055,.005,.065,.125,.185]) for(const side of [-1,1]) {
+      const x=sx*.09+side*.025, y=.006, zz=z;
+      const base=g.count, r=.0065, h=.009;
+      for(let j=0;j<6;j++) { const a=j/6*Math.PI*2; const uv=uvOf('boot',.15+j*.11,.90);
+        g.vert(x+Math.cos(a)*r,y,zz+Math.sin(a)*r,0,-1,0,uv[0],uv[1],1,1,1,foot,foot,1);
+      }
+      const uv=uvOf('boot',.55,.90), top=g.vert(x,y-h,zz,0,-1,0,uv[0],uv[1],1,1,1,foot,foot,1);
+      for(let j=0;j<6;j++) g.tri(base+j,base+(j+1)%6,top);
+    }
+  }
+  return g;
+}
+
 export function buildBodyGeoHD(D = 1) {
   const g = new Geo();
   emit(g, torsoGrid(dd(44, D, 18), ev(dd(30, D, 14))));
@@ -266,7 +315,9 @@ export function buildBodyGeoHD(D = 1) {
   for (const e of earGrids(dd(9, D, 6), ev(dd(10, D, 8)))) emit(g, e);
   for (const sx of [1, -1]) emit(g, armGrid(dd(40, D, 20), ev(dd(18, D, 10)), sx));
   for (const sx of [1, -1]) emit(g, legGrid(dd(46, D, 22), ev(dd(20, D, 12)), sx));
-  for (const sx of [1, -1]) emit(g, bootGrid(dd(22, D, 12), ev(dd(18, D, 10)), sx));
+  for (const sx of [1, -1]) emit(g, bootGrid(dd(26, D, 14), ev(dd(22, D, 12)), sx));
+  const detail = playerDetailGeo();
+  const offset = g.count; g.v.push(...detail.v); g.i.push(...detail.i.map(i => i + offset));
   return g;
 }
 export function buildHairGeoHD(style, D = 1) {
