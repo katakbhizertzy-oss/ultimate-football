@@ -9,8 +9,8 @@ import { poseFor, makePose, POSE_KEYS, LEGACY_RE } from './gl/poses.js';
 import { newBlend, blendPose, secondary } from './gl/blend.js';
 
 const PLAYER_H = 27;                       // world units (game scale: ball height 9 = chest, 33 = crossbar)
-const HEIGHT = { Low: 400, Medium: 560, High: 760 };
-const DETAIL = { Low: .5, Medium: .72, High: 1 }, ATLAS = { Low: 256, Medium: 512, High: 1024 };
+const HEIGHT = { Low: 420, Medium: 720, High: 1080, Ultra: 1440 };
+const DETAIL = { Low: .5, Medium: .85, High: 1.2, Ultra: 1.55 }, ATLAS = { Low: 256, Medium: 512, High: 1024, Ultra: 1024 };
 const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
 const tmpA = mat4.create(), tmpB = mat4.create(), tmpC = mat4.create(), mm = mat4.create(), bm = mat4.create();
 
@@ -19,7 +19,7 @@ export class Renderer {
     this.canvas = canvas; this.quality = quality; this.eng = new Engine(canvas); this.camera = new Camera(); this.anim = null; this.time = 0;
     this.world = buildWorld(this.eng); this.buildMeshes(); this.rig = new Rig(); this.target = makePose();
     this.radar = document.getElementById('radar').getContext('2d'); this.models = new Map(); this.parts = [];
-    this.eng.fog.col = [.66, .78, .9]; this.eng.fog.near = 650; this.eng.fog.far = 2300; this.eng.amb = .64; this.eng.light = [.35, .85, .4];
+    this.eng.fog.col = [.69, .79, .88]; this.eng.fog.near = 1250; this.eng.fog.far = 4200; this.eng.amb = .72; this.eng.light = [-.42, .88, .30];
   }
   buildMeshes() {
     const E = this.eng, D = DETAIL[this.quality] || .72; for (const m of [this.body, ...(this.hair ? Object.values(this.hair) : [])]) if (m) { E.gl.deleteBuffer(m.vb); E.gl.deleteBuffer(m.ib); }
@@ -29,7 +29,7 @@ export class Renderer {
   resize() {
     const dpr = Math.min(window.devicePixelRatio || 1, 2), w = Math.round(innerWidth * dpr), h = Math.round(innerHeight * dpr);
     if (this.canvas.width !== w || this.canvas.height !== h) { this.canvas.width = w; this.canvas.height = h; }
-    this.eng.setTarget(HEIGHT[this.quality] || 240);
+    this.eng.setTarget(HEIGHT[this.quality] || 720);
   }
   // build a texture + animation state for every player of a new match
   async setMatch(game, mgr, progress) {
@@ -70,6 +70,7 @@ export class Renderer {
     E.draw(W.ground, null, null, { cull: false }); E.draw(W.pitch, W.tex.pitch, null, { cull: false });
     E.draw(W.walls, null, null, { cull: false }); E.draw(W.ads, W.tex.ad, null, { cull: false });
     const fr = Math.floor(this.time * 2.5) & 1; E.draw(W.stand[fr], W.tex['crowd' + fr], null, { cull: false });
+    E.draw(W.roof, null, null, { cull: false }); E.draw(W.lights, null, null, { cull: false });
     E.draw(W.goals, null, null, { cull: false }); E.draw(W.nets, W.tex.net, null, { cull: false }); E.draw(W.flags, null, null, { cull: false }); E.draw(W.towers, null, null, { cull: false });
     if (game) {
       const live = []; for (const p of game.players) { const M = this.updatePlayer(p, dt); if (M) live.push([p, M]); }
