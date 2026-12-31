@@ -1,9 +1,9 @@
-// Tiny WebGL1 engine with a PlayStation-1 look:
-//  - scene is drawn into a low-resolution framebuffer and upscaled with nearest filtering
-//  - vertices snap to the low-res pixel grid (the typical PS1 "wobble")
-//  - affine (non perspective-correct) texture mapping, nearest-neighbour textures
-//  - Gouraud vertex lighting, 5-bit colour with ordered dithering, distance fog
-//  - GPU skinning (2 bones per vertex) for the player bodies
+// Lightweight WebGL1 engine with scalable HD stadium rendering:
+//  - scene is rendered to a scalable framebuffer with high-quality linear upscaling
+//  - HD player meshes retain perspective-correct texture mapping
+//  - configurable post-process color grading
+//  - per-pixel material lighting, specular response and distance fog
+//  - GPU skinning (2 bones per vertex) for animated player bodies
 import { mat4 } from './math.js';
 
 export const MAX_BONES = 13;
@@ -89,7 +89,7 @@ void main(){
 }`;
 
 const PVS = `attribute vec2 aP; varying vec2 vT; void main(){ vT = aP * .5 + .5; gl_Position = vec4(aP, 0., 1.); }`;
-const PFS = `precision mediump float; uniform sampler2D uTex; uniform vec2 uTexel; varying vec2 vT;
+const PFS = `precision mediump float; uniform sampler2D uTex; uniform vec2 uTexel; uniform float uStyle; varying vec2 vT;
 float lu(vec3 c){ return dot(c, vec3(.299, .587, .114)); }
 void main(){
   vec3 c = texture2D(uTex, vT).rgb;
@@ -105,7 +105,10 @@ void main(){
   float lb = lu(b); c = (lb < lmin || lb > lmax) ? a : b;
   vec3 n = texture2D(uTex, vT + vec2(0., uTexel.y)).rgb + texture2D(uTex, vT - vec2(0., uTexel.y)).rgb + texture2D(uTex, vT + vec2(uTexel.x, 0.)).rgb + texture2D(uTex, vT - vec2(uTexel.x, 0.)).rgb;
   c = clamp(c + (c - n * .25) * .25, 0., 1.);
-  vec2 d = vT - .5; c *= 1.0 - dot(d, d) * .45;
+  vec2 d = vT - .5; c *= 1.0 - dot(d, d) * (uStyle > 1.5 ? .12 : .22);
+  if (uStyle < .5) { float y = lu(c); c = mix(vec3(y), c, 1.12); }
+  else if (uStyle > 1.5) { c = pow(max(c, vec3(0.0)), vec3(.94)); c = c * (1.08 - .08 * c); }
+  else { c = pow(max(c, vec3(0.0)), vec3(.98)); }
   gl_FragColor = vec4(c, 1.);
 }`;
 
@@ -179,7 +182,7 @@ export class Engine {
   mesh(geo) { return new Mesh(this.gl, geo); }
   free(tex) { if (tex) this.gl.deleteTexture(tex); }
 
-  // internal render resolution: fixed height (PS1 ~240 lines), width follows the screen aspect
+  // Internal render resolution scales with the selected graphics preset.
   setTarget(height) {
     const gl = this.gl, cw = this.canvas.width, ch = this.canvas.height;
     const rh = Math.max(120, Math.min(height, ch)), rw = Math.max(160, Math.round(rh * cw / ch));
@@ -228,7 +231,7 @@ export class Engine {
     if (o.cull === false) gl.disable(gl.CULL_FACE); else gl.enable(gl.CULL_FACE);
     gl.drawElements(gl.TRIANGLES, mesh.n, gl.UNSIGNED_SHORT, 0);
   }
-  // blit the low-res target to the canvas with nearest filtering
+  // Upscale the scene target and apply the selected color grade.
   present() {
     const gl = this.gl;
     gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, this.canvas.width, this.canvas.height);
@@ -238,6 +241,7 @@ export class Engine {
     const pa = gl.getAttribLocation(this.post, 'aP');
     gl.bindBuffer(gl.ARRAY_BUFFER, this.quadVB); gl.enableVertexAttribArray(pa); gl.vertexAttribPointer(pa, 2, gl.FLOAT, false, 0, 0);
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, this.fbTex); gl.uniform1i(gl.getUniformLocation(this.post, 'uTex'), 0); gl.uniform2f(gl.getUniformLocation(this.post, 'uTexel'), 1 / this.rw, 1 / this.rh);
+    gl.uniform1f(gl.getUniformLocation(this.post, 'uStyle'), this.shaderStyle == null ? 1.0 : this.shaderStyle);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4); gl.disableVertexAttribArray(pa);
   }
 }
